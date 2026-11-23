@@ -1,0 +1,27 @@
+---
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "{{ '/recenzie/index.html' if lang == 'ro' else '/en/review/index.html' }}"
+layout: base.njk
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "{{ 'Lasă o recenzie' if lang == 'ro' else 'Leave a review' }} - {{ site.name }}"
+  description: "{{ 'Spune-ne cum a fost sejurul la Studio Dandelion.' if lang == 'ro' else 'Tell us how your stay at Studio Dandelion was.' }}"
+  urlRo: "/recenzie/"
+  urlEn: "/en/review/"
+---
+<main class="page-hero page-hero-center">
+  <div class="wrap">
+    <span class="eyebrow">Studio Dandelion</span>
+  </div>
+</main>
+
+<section class="block" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv-card" id="review" data-lang="{{ lang }}"><p>{{ "Se încarcă..." if lang == "ro" else "Loading..." }}</p></div>
+  </div>
+</section>
+
+<script src="/assets/js/review.js" defer></script>

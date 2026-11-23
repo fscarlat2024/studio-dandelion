@@ -1,0 +1,23 @@
+---
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "{{ '/checkin/index.html' if lang == 'ro' else '/en/checkin/index.html' }}"
+layout: base.njk
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "{{ 'Check-in online' if lang == 'ro' else 'Online check-in' }} - {{ site.name }}"
+  description: "{{ 'Check-in online la Studio Dandelion: poza actului de identitate și regulamentul.' if lang == 'ro' else 'Online check-in at Studio Dandelion: ID photo and house rules.' }}"
+  urlRo: "/checkin/"
+  urlEn: "/en/checkin/"
+---
+<section class="block" style="padding-top:2rem">
+  <div class="wrap">
+    <span class="eyebrow" id="ci-apt">Studio Dandelion</span>
+    <h1 class="mg-title">{{ "Check-in online" if lang == "ro" else "Online check-in" }}</h1>
+    <div class="manage-card ci-card" id="checkin" data-lang="{{ lang }}"><p>{{ "Se încarcă..." if lang == "ro" else "Loading..." }}</p></div>
+  </div>
+</section>
+
+<script src="/assets/js/checkin.js" defer></script>

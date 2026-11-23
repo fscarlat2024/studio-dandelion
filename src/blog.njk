@@ -1,0 +1,34 @@
+---
+layout: base.njk
+lang: ro
+permalink: /blog/
+title: "Ghid Sinaia — cazare, atracții și activități | Studio Dandelion"
+description: "Articole despre cazarea în Sinaia cu piscină și spa, ce vizitezi lângă Castelul Peleș, Bucegi și Sfinx, plus activități: ATV, snowmobil și excursii."
+eyebrow: "Ghid Sinaia"
+ogImage: /assets/img/sinaia/peles.jpg
+---
+<main class="page-hero page-hero-center">
+  <div class="wrap">
+    <span class="eyebrow">Ghid Sinaia</span>
+    <h1 style="text-align:center;margin:1rem auto;max-width:18ch">Ghidul tău pentru o vacanță în Sinaia</h1>
+    <p class="lede" style="max-width:52ch;margin:0 auto;text-align:center">Unde să stai, ce să vezi și ce să faci — scris de gazdele de la Studio Dandelion, din complexul Green Future Sinaia.</p>
+  </div>
+</main>
+
+<section class="block" style="padding-top:2rem">
+  <div class="wrap">
+    <div class="blog-list">
+      {% for post in collections.blog %}
+      <a class="blog-card" href="{{ post.url }}">
+        {% if post.data.ogImage %}<span class="blog-card-img" style="background-image:url('{{ post.data.ogImage }}')"></span>{% endif %}
+        <span class="blog-card-body">
+          <span class="blog-card-eyebrow">{{ post.data.eyebrow or "Ghid Sinaia" }}</span>
+          <b>{{ post.data.title }}</b>
+          <span>{{ post.data.excerpt }}</span>
+          <span class="blog-card-more">Citește →</span>
+        </span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

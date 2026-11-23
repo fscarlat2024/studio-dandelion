@@ -11,7 +11,7 @@ eleventyComputed:
   urlRo: "/rezervare/"
   urlEn: "/en/booking/"
 ---
-<main class="page-hero page-hero-center">
+<main class="page-hero page-hero-center bk-hero">
   <div class="wrap">
     <span class="eyebrow">{{ 'Rezervare directă' if lang == 'ro' else 'Direct booking' }}</span>
     <h1 style="max-width:none;text-align:center;margin:1rem auto">{{ 'Alege perioada și rezervă' if lang == 'ro' else 'Choose your dates and book' }}</h1>
@@ -25,4 +25,14 @@ eleventyComputed:
   </div>
 </section>
 
+<!-- linkul din email (?cod=&t=): rezervarea existenta, cu anulare si check-in -->
+<section class="block mg-section" style="padding-top:2rem">
+  <div class="wrap">
+    <span class="eyebrow">Studio Dandelion</span>
+    <h1 class="mg-title">{{ 'Rezervarea ta' if lang == 'ro' else 'Your booking' }}</h1>
+    <div class="manage-card" id="manage" data-lang="{{ lang }}" hidden></div>
+  </div>
+</section>
+
+<script src="/assets/js/manage.js" defer></script>
 <script src="/assets/js/booking.js" defer></script>

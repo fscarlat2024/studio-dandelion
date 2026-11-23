@@ -13,6 +13,14 @@ module.exports = function (eleventyConfig) {
     api.getFilteredByGlob("src/apartments/*.md").filter((i) => i.data.lang === "en").sort(byOrder)
   );
 
+  // Blog (Ghid Sinaia) - articole RO, cele mai noi primele
+  eleventyConfig.addCollection("blog", (api) =>
+    api.getFilteredByGlob("src/blog/*.md").sort((a, b) => b.date - a.date)
+  );
+  eleventyConfig.addFilter("roDate", (d) =>
+    new Date(d).toLocaleDateString("ro-RO", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+  );
+
   return {
     dir: {
       input: "src",
