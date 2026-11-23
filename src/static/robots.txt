@@ -1,11 +1,11 @@
 User-agent: *
 Allow: /
 
-# OpenAI GPTBot — intentionally allowed (ChatGPT training & answers)
+# OpenAI GPTBot - intentionally allowed (ChatGPT training and answers)
 User-agent: GPTBot
 Allow: /
 
-# OpenAI search bot (ChatGPT live web answers) — allowed
+# OpenAI search bot (ChatGPT live web answers) - allowed
 User-agent: OAI-SearchBot
 Allow: /
 
