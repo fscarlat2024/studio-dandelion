@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 lang: ro
+urlRo: /blog/atv-snowmobil-excursii-bucegi/
+urlEn: /en/blog/atv-snowmobile-tours-bucegi/
 title: "ATV, snowmobil și excursii în Bucegi, din Sinaia"
 description: "Activități de aventură în Sinaia: plimbări cu ATV-ul vara, ture cu snowmobilul iarna și excursii organizate în Munții Bucegi. Numere de contact și sfaturi."
 date: 2026-11-02

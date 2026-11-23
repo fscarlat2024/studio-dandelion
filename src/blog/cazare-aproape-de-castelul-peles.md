@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 lang: ro
+urlRo: /blog/cazare-aproape-de-castelul-peles/
+urlEn: /en/blog/accommodation-near-peles-castle/
 title: "Cazare aproape de Castelul Peleș, Sinaia"
 description: "Vrei cazare lângă Castelul Peleș în Sinaia? Studio Dandelion este la câteva minute de Peleș, Pelișor și Mănăstirea Sinaia, cu vedere la munte și zonă wellness."
 date: 2026-11-08

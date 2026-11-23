@@ -2,12 +2,16 @@
 layout: base.njk
 lang: ro
 ---
+{% set isEn = lang == "en" %}
+{% set guide = "Sinaia Guide" if isEn else "Ghid Sinaia" %}
+{% set posts = collections.blogEn if isEn else collections.blogRo %}
+{% set bookUrl = "/en/booking/" if isEn else "/rezervare/" %}
 <main class="page-hero page-hero-center art-head">
   <div class="wrap">
-    <a href="/blog/" class="back-pill">← {{ "Ghid Sinaia" }}</a>
-    <span class="eyebrow">{{ eyebrow or "Ghid Sinaia" }}</span>
+    <a href="{{ '/en/blog/' if isEn else '/blog/' }}" class="back-pill">← {{ guide }}</a>
+    <span class="eyebrow">{{ eyebrow or guide }}</span>
     <h1 style="text-align:center;margin:1rem auto;max-width:22ch">{{ title }}</h1>
-    {% if date %}<p class="art-date">{{ date | roDate }}</p>{% endif %}
+    {% if date %}<p class="art-date">{% if isEn %}{{ date | enDate }}{% else %}{{ date | roDate }}{% endif %}</p>{% endif %}
   </div>
 </main>
 
@@ -26,22 +30,31 @@ lang: ro
 <section class="block" id="rezervare-cta" style="padding-top:0">
   <div class="wrap">
     <div class="band">
+      {% if isEn %}
+      <span class="pill">Direct booking · no commission</span>
+      <h2>Come to Studio Dandelion</h2>
+      <p>A bright studio with mountain view in the Green Future Sinaia complex — indoor pool, sauna and jacuzzi just steps away.</p>
+      <div class="cta-row">
+        <a href="{{ bookUrl }}" class="btn btn-ochre btn-lg">Check availability</a>
+        <a href="https://wa.me/40742083362" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Message on WhatsApp</a>
+      </div>
+      {% else %}
       <span class="pill">Rezervare directă · fără comision</span>
       <h2>Vino la Studio Dandelion</h2>
       <p>Garsonieră cu vedere la munte în complexul Green Future Sinaia — piscină interioară, saună și jacuzzi la câțiva pași.</p>
       <div class="cta-row">
-        <a href="/rezervare/" class="btn btn-ochre btn-lg">Vezi disponibilitatea</a>
+        <a href="{{ bookUrl }}" class="btn btn-ochre btn-lg">Vezi disponibilitatea</a>
         <a href="https://wa.me/40742083362" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Scrie pe WhatsApp</a>
       </div>
+      {% endif %}
     </div>
   </div>
 </section>
 
-{% set posts = collections.blog %}
 {% if posts and posts.length > 1 %}
 <section class="block" id="alte-articole" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Citește și</span><h2>Alte articole</h2></div>
+    <div class="sec-head"><span class="eyebrow">{{ "Read next" if isEn else "Citește și" }}</span><h2>{{ "More articles" if isEn else "Alte articole" }}</h2></div>
     <div class="blog-list">
       {% for post in posts %}{% if post.url != page.url and loop.index <= 4 %}
       <a class="blog-card" href="{{ post.url }}">
@@ -61,7 +74,8 @@ lang: ro
   "headline": "{{ title }}",
   "description": "{{ description }}",
   "image": "{{ site.url }}{{ ogImage }}",
-  "datePublished": "{{ date | roDate }}",
+  "datePublished": "{% if isEn %}{{ date | enDate }}{% else %}{{ date | roDate }}{% endif %}",
+  "inLanguage": "{{ lang }}",
   "author": { "@type": "Organization", "name": "Studio Dandelion" },
   "publisher": { "@type": "Organization", "name": "Studio Dandelion", "logo": { "@type": "ImageObject", "url": "{{ site.url }}/assets/img/brand/logo-gold.png" } },
   "mainEntityOfPage": "{{ site.url }}{{ page.url }}"

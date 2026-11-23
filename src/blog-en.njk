@@ -1,0 +1,36 @@
+---
+layout: base.njk
+lang: en
+permalink: /en/blog/
+urlRo: /blog/
+urlEn: /en/blog/
+title: "Sinaia Guide — stays, sights and activities | Studio Dandelion"
+description: "Articles on accommodation in Sinaia with pool and spa, what to see near Peleș Castle, Bucegi and the Sphinx, plus activities: ATV, snowmobile and tours."
+eyebrow: "Sinaia Guide"
+ogImage: /assets/img/sinaia/peles.jpg
+---
+<main class="page-hero page-hero-center">
+  <div class="wrap">
+    <span class="eyebrow">Sinaia Guide</span>
+    <h1 style="text-align:center;margin:1rem auto;max-width:18ch">Your guide to a holiday in Sinaia</h1>
+    <p class="lede" style="max-width:52ch;margin:0 auto;text-align:center">Where to stay, what to see and what to do — written by the hosts of Studio Dandelion, in the Green Future Sinaia complex.</p>
+  </div>
+</main>
+
+<section class="block" style="padding-top:2rem">
+  <div class="wrap">
+    <div class="blog-list">
+      {% for post in collections.blogEn %}
+      <a class="blog-card" href="{{ post.url }}">
+        {% if post.data.ogImage %}<span class="blog-card-img" style="background-image:url('{{ post.data.ogImage }}')"></span>{% endif %}
+        <span class="blog-card-body">
+          <span class="blog-card-eyebrow">{{ post.data.eyebrow or "Sinaia Guide" }}</span>
+          <b>{{ post.data.title }}</b>
+          <span>{{ post.data.excerpt }}</span>
+          <span class="blog-card-more">Read →</span>
+        </span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

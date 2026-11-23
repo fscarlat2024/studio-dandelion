@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 lang: ro
+urlRo: /blog/ce-vizitezi-in-sinaia/
+urlEn: /en/blog/what-to-visit-in-sinaia/
 title: "Ce vizitezi în Sinaia: Peleș, Pelișor, Bucegi și Sfinx"
 description: "Ghid cu cele mai frumoase obiective din Sinaia: Castelul Peleș, Pelișor, Mănăstirea Sinaia, Munții Bucegi, Sfinxul și Babele. Ce să vezi și cum ajungi."
 date: 2026-11-05

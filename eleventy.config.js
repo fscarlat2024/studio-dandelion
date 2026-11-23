@@ -13,12 +13,19 @@ module.exports = function (eleventyConfig) {
     api.getFilteredByGlob("src/apartments/*.md").filter((i) => i.data.lang === "en").sort(byOrder)
   );
 
-  // Blog (Ghid Sinaia) - articole RO, cele mai noi primele
-  eleventyConfig.addCollection("blog", (api) =>
-    api.getFilteredByGlob("src/blog/*.md").sort((a, b) => b.date - a.date)
+  // Blog (Ghid Sinaia) - articole pe limba, cele mai noi primele
+  const newest = (a, b) => b.date - a.date;
+  eleventyConfig.addCollection("blogRo", (api) =>
+    api.getFilteredByGlob("src/blog/*.md").filter((i) => i.data.lang === "ro").sort(newest)
+  );
+  eleventyConfig.addCollection("blogEn", (api) =>
+    api.getFilteredByGlob("src/blog/*.md").filter((i) => i.data.lang === "en").sort(newest)
   );
   eleventyConfig.addFilter("roDate", (d) =>
     new Date(d).toLocaleDateString("ro-RO", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+  );
+  eleventyConfig.addFilter("enDate", (d) =>
+    new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
   );
 
   return {

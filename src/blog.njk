@@ -2,6 +2,8 @@
 layout: base.njk
 lang: ro
 permalink: /blog/
+urlRo: /blog/
+urlEn: /en/blog/
 title: "Ghid Sinaia — cazare, atracții și activități | Studio Dandelion"
 description: "Articole despre cazarea în Sinaia cu piscină și spa, ce vizitezi lângă Castelul Peleș, Bucegi și Sfinx, plus activități: ATV, snowmobil și excursii."
 eyebrow: "Ghid Sinaia"
@@ -18,7 +20,7 @@ ogImage: /assets/img/sinaia/peles.jpg
 <section class="block" style="padding-top:2rem">
   <div class="wrap">
     <div class="blog-list">
-      {% for post in collections.blog %}
+      {% for post in collections.blogRo %}
       <a class="blog-card" href="{{ post.url }}">
         {% if post.data.ogImage %}<span class="blog-card-img" style="background-image:url('{{ post.data.ogImage }}')"></span>{% endif %}
         <span class="blog-card-body">

@@ -11,6 +11,9 @@ eleventyExcludeFromCollections: true
   <url><loc>{{ site.url }}/rezervare/</loc></url>
   <url><loc>{{ site.url }}/en/booking/</loc></url>
   <url><loc>{{ site.url }}/blog/</loc></url>
-  {% for post in collections.blog %}<url><loc>{{ site.url }}{{ post.url }}</loc></url>
+  {% for post in collections.blogRo %}<url><loc>{{ site.url }}{{ post.url }}</loc></url>
+  {% endfor %}
+  <url><loc>{{ site.url }}/en/blog/</loc></url>
+  {% for post in collections.blogEn %}<url><loc>{{ site.url }}{{ post.url }}</loc></url>
   {% endfor %}
 </urlset>
