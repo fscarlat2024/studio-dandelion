@@ -56,11 +56,10 @@ layout: base.njk
       <span class="eyebrow">{{ t.ap_gallery_eyebrow }}</span>
       <h2>{{ t.ap_gallery_title }}</h2>
     </div>
-    <div class="gallery-show">
-      <div class="hero-slides" data-slideshow data-arrows>
-        {% for g in gallery %}<div class="hero-slide{% if loop.first %} is-active{% endif %}" style="background-image:url('{{ g.src }}')" role="img" aria-label="{{ g['alt_' ~ lang] or name }}"></div>{% endfor %}
-      </div>
-    </div>
+    {% set gp = [hero] %}{% for g in gallery %}{% set gp = (gp.push(g.src), gp) %}{% endfor %}
+    {% set q = reviews[0] if reviews and reviews.length else null %}
+    {% set gdata = { photos: gp, name: name, score: reviewScore, count: reviewCount, url: bookingUrl, reviewsHref: "#recenzii", quote: (q['text_' ~ lang] if q else ""), author: (q.author if q else "") } %}
+    <div class="pg-wrap" data-photo-grid data-photos="{{ gdata | dump | urlencode }}"></div>
   </div>
 </section>
 {% endif %}
