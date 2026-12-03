@@ -1,0 +1,42 @@
+---
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "{{ '/scrie/index.html' if lang == 'ro' else '/en/write/index.html' }}"
+layout: base.njk
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "{{ 'Scrie-ne' if lang == 'ro' else 'Write to us' }} - {{ site.name }}"
+  description: "{{ 'Întreabă-ne despre disponibilitate sau rezervare la Studio Dandelion.' if lang == 'ro' else 'Ask us about availability or booking at Studio Dandelion.' }}"
+  urlRo: "/scrie/"
+  urlEn: "/en/write/"
+---
+<main class="page-hero page-hero-center">
+  <div class="wrap">
+    <span class="eyebrow">Studio Dandelion</span>
+  </div>
+</main>
+
+<section class="block" style="padding-top:0">
+  <div class="wrap">
+    <form class="rv-card" id="write" data-lang="{{ lang }}" style="display:grid;gap:.85rem">
+      <h1>{{ "Scrie-ne" if lang == "ro" else "Write to us" }}</h1>
+      <p style="margin:0">{{ "Întreabă-ne despre disponibilitate, preț sau orice altceva. Îți răspundem pe email." if lang == "ro" else "Ask about availability, price or anything else. We will reply by email." }}</p>
+      <label class="bk-field"><span>{{ "Nume" if lang == "ro" else "Name" }}</span><input name="name" required maxlength="80" autocomplete="name"></label>
+      <label class="bk-field"><span>Email</span><input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+      <label class="bk-field"><span>{{ "Telefon (opțional)" if lang == "ro" else "Phone (optional)" }}</span><input name="phone" type="tel" maxlength="30" autocomplete="tel"></label>
+      <div style="display:grid;grid-template-columns:1fr 1fr 90px;gap:.6rem">
+        <label class="bk-field"><span>{{ "Sosire" if lang == "ro" else "Arrival" }}</span><input name="checkin" type="date"></label>
+        <label class="bk-field"><span>{{ "Plecare" if lang == "ro" else "Departure" }}</span><input name="checkout" type="date"></label>
+        <label class="bk-field"><span>{{ "Persoane" if lang == "ro" else "Guests" }}</span><input name="guests" type="number" min="1" max="4" value="2"></label>
+      </div>
+      <label class="bk-field"><span>{{ "Mesaj" if lang == "ro" else "Message" }}</span><textarea name="message" rows="4" required maxlength="2000" placeholder="{{ 'Bună ziua, este liber studioul în perioada aceasta?' if lang == 'ro' else 'Hi, is the studio free on these dates?' }}"></textarea></label>
+      <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <p role="status" id="write-status" style="margin:0"></p>
+      <button type="submit" class="btn btn-primary btn-lg">{{ "Trimite" if lang == "ro" else "Send" }}</button>
+    </form>
+  </div>
+</section>
+
+<script src="/assets/js/write.js" defer></script>
