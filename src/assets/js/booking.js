@@ -8,7 +8,7 @@
   const lang = root.dataset.lang === "en" ? "en" : "ro";
   const T = {
     ro: {
-      checkin: "Sosire", checkout: "Plecare", pick: "Alege data", adults: "Adulți", children: "Copii",
+      checkin: "Sosire", checkout: "Plecare", pick: "Alege data", adults: "Adulți", children: "Copii", kidsSub: "sub 2 ani gratuit · peste 14 ani = adult", childAge: (n) => `Vârsta copilului ${n}`, ageOpt: (a) => (a === 0 ? "sub 2 ani" : `${a} ani`), agesHint: "Alege vârsta fiecărui copil.",
       pickDates: "Alege data sosirii și a plecării în calendar.", pickOut: "Alege acum data plecării.",
       nights: (n) => (n === 1 ? "1 noapte" : `${n} nopți`), cleaning: "Curățenie", total: "Total", club: (l, p) => `Reducere ${l} (${p}%)`,
       joinHint: "Cu un cont Green Future Club, rezervarea îți aduce reduceri la sejururile viitoare.", join: "Creează cont",
@@ -33,14 +33,14 @@
       code: "Cod rezervare", manage: "Vezi sau anulează rezervarea", prev: "Luna anterioară", nextM: "Luna următoare",
       unavailable: "Perioada tocmai a fost ocupată. Te rugăm să alegi alte date.",
       min_nights: (e) => `Sejurul minim pentru această perioadă este de ${e.minNights} nopți.`,
-      too_many_guests: (e) => `Apartamentul primește cel mult ${e.capacity} persoane.`,
+      too_many_guests: (e) => `Apartamentul primește cel mult ${e.capacity} persoane.`, invalid_ages: "Alege vârsta fiecărui copil.",
       invalid_name: "Scrie numele complet.", invalid_email: "Adresa de email nu pare corectă.",
       invalid_phone: "Numărul de telefon nu pare corect.", accept_required: "Bifează acordul pentru a continua.",
       too_many_requests: "Prea multe încercări. Te rugăm să revii puțin mai târziu.",
       generic: "Nu am putut finaliza. Te rugăm să încerci din nou sau să ne scrii.",
     },
     en: {
-      checkin: "Check-in", checkout: "Check-out", pick: "Select date", adults: "Adults", children: "Children",
+      checkin: "Check-in", checkout: "Check-out", pick: "Select date", adults: "Adults", children: "Children", kidsSub: "under 2 free · over 14 = adult", childAge: (n) => `Age of child ${n}`, ageOpt: (a) => (a === 0 ? "under 2" : `${a} years`), agesHint: "Please choose the age of each child.",
       pickDates: "Select your check-in and check-out dates in the calendar.", pickOut: "Now select your check-out date.",
       nights: (n) => (n === 1 ? "1 night" : `${n} nights`), cleaning: "Cleaning", total: "Total", club: (l, p) => `${l} discount (${p}%)`,
       joinHint: "With a Green Future Club account, this booking earns you discounts on future stays.", join: "Create account",
@@ -65,7 +65,7 @@
       code: "Booking code", manage: "View or cancel your booking", prev: "Previous month", nextM: "Next month",
       unavailable: "These dates were just taken. Please select other dates.",
       min_nights: (e) => `The minimum stay for this period is ${e.minNights} nights.`,
-      too_many_guests: (e) => `The apartment hosts at most ${e.capacity} guests.`,
+      too_many_guests: (e) => `The apartment hosts at most ${e.capacity} guests.`, invalid_ages: "Please choose the age of each child.",
       invalid_name: "Please enter your full name.", invalid_email: "This email address does not look right.",
       invalid_phone: "This phone number does not look right.", accept_required: "Please tick the consent box to continue.",
       too_many_requests: "Too many attempts. Please come back a little later.",
@@ -97,7 +97,7 @@
     return typeof m === "function" ? m(e) : m || T.generic;
   };
 
-  const state = { property: null, days: new Map(), first: null, last: null, month: null, checkin: null, checkout: null, adults: 2, children: 0, quote: null, step: "dates", error: "" };
+  const state = { property: null, days: new Map(), first: null, last: null, month: null, checkin: null, checkout: null, adults: 2, children: 0, ages: [], quote: null, step: "dates", error: "" };
   const calEl = h("div", { class: "bk-cal" });
   const sideEl = h("aside", { class: "bk-side", "aria-live": "polite" });
 
@@ -180,20 +180,36 @@
     );
   }
 
+  // ocupa loc: adultii si copiii de 2-14 ani; sub 2 ani e gratuit si nu ocupa loc
+  const counted = () => state.adults + state.ages.filter((a) => a !== "0" && a !== "").length;
   function stepper(label, key, min) {
-    const total = state.adults + state.children;
-    return h("div", { class: "bk-step" }, h("span", null, label),
+    const full = key === "children" ? state.children >= 6 : counted() >= state.property.capacity;
+    return h("div", { class: "bk-step" }, h("span", null, label, key === "children" ? h("small", { class: "bk-step-sub" }, T.kidsSub) : null),
       h("div", { class: "bk-step-ctl" },
         h("button", { type: "button", "aria-label": `${label} -`, disabled: state[key] <= min, on: { click: () => change(key, -1) } }, "−"),
         h("output", null, String(state[key])),
-        h("button", { type: "button", "aria-label": `${label} +`, disabled: total >= state.property.capacity, on: { click: () => change(key, 1) } }, "+")));
+        h("button", { type: "button", "aria-label": `${label} +`, disabled: full, on: { click: () => change(key, 1) } }, "+")));
   }
-  function change(key, n) { state[key] += n; state.error = ""; renderSide(); if (state.checkout) loadQuote(); }
+  function change(key, n) {
+    state[key] += n;
+    if (key === "children") { while (state.ages.length < state.children) state.ages.push(""); state.ages.length = state.children; }
+    state.error = ""; renderSide(); if (state.checkout) loadQuote();
+  }
+  const agesDone = () => state.ages.length === state.children && state.ages.every((a) => a !== "");
+  // cate un camp "Varsta copilului" pentru fiecare copil, ca la Booking
+  function agePickers() {
+    if (!state.children) return null;
+    const ages = [0]; for (let a = 2; a <= 14; a++) ages.push(a);
+    return h("div", { class: "bk-ages" }, ...state.ages.map((v, i) => h("label", { class: "bk-age" }, h("span", null, T.childAge(i + 1)),
+      h("select", { on: { change: (ev) => { state.ages[i] = ev.target.value; state.error = ""; renderSide(); if (state.checkout) loadQuote(); } } },
+        h("option", { value: "", selected: v === "" }, "—"),
+        ...ages.map((a) => h("option", { value: String(a), selected: String(a) === String(v) }, T.ageOpt(a)))))));
+  }
 
   async function loadQuote() {
     const r = await fetch(API + "/api/quote", {
       method: "POST", headers: { "content-type": "application/json", ...authHeader() },
-      body: JSON.stringify({ slug: root.dataset.slug, checkin: state.checkin, checkout: state.checkout, guests: state.adults + state.children }),
+      body: JSON.stringify({ slug: root.dataset.slug, checkin: state.checkin, checkout: state.checkout, guests: counted() }),
     }).catch(() => null);
     const data = r ? await r.json().catch(() => ({})) : {};
     state.quote = r && r.ok && data.available ? data : null;
@@ -238,11 +254,12 @@
       h("div", { class: "bk-dates" },
         h("div", null, h("small", null, T.checkin), h("b", null, state.checkin ? longDate(state.checkin) : T.pick)),
         h("div", null, h("small", null, T.checkout), h("b", null, state.checkout ? longDate(state.checkout) : T.pick))),
-      stepper(T.adults, "adults", 1), stepper(T.children, "children", 0),
+      stepper(T.adults, "adults", 1), stepper(T.children, "children", 0), agePickers(),
+      !agesDone() ? h("p", { class: "bk-hint" }, T.agesHint) : null,
       hint ? h("p", { class: "bk-hint" }, hint) : null,
       p.minNights > 1 && !state.checkout ? h("p", { class: "bk-hint" }, T.minStay(p.minNights)) : null,
       errorBox(), priceLines(),
-      h("button", { type: "button", class: "btn btn-primary btn-lg bk-go", disabled: !state.quote, on: { click: () => { state.step = "form"; state.error = ""; renderSide(); } } }, T.next),
+      h("button", { type: "button", class: "btn btn-primary btn-lg bk-go", disabled: !state.quote || !agesDone(), on: { click: () => { state.step = "form"; state.error = ""; renderSide(); } } }, T.next),
       notes()].filter(Boolean));
   }
 
@@ -286,7 +303,7 @@
     const r = await fetch(API + "/api/bookings", {
       method: "POST", headers: { "content-type": "application/json", ...authHeader() },
       body: JSON.stringify({
-        slug: root.dataset.slug, checkin: state.checkin, checkout: state.checkout, adults: state.adults, children: state.children, lang,
+        slug: root.dataset.slug, checkin: state.checkin, checkout: state.checkout, adults: state.adults, children: state.children, childrenAges: state.ages.map(Number), lang,
         name: f.get("name"), email: f.get("email"), phone: f.get("phone"), note: f.get("note"), website: f.get("website"), accept: f.get("accept") === "on", pushToken: window.GF_NATIVE_PUSH?.token, payNow: f.get("payMethod") === "now",
       }),
     }).catch(() => null);
