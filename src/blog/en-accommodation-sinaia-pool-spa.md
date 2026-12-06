@@ -5,7 +5,7 @@ permalink: /en/blog/accommodation-sinaia-pool-spa/
 urlRo: /blog/cazare-sinaia-piscina-spa/
 urlEn: /en/blog/accommodation-sinaia-pool-spa/
 title: "Accommodation in Sinaia with pool and spa — 2026 guide"
-description: "Looking for accommodation in Sinaia with an indoor pool, sauna and jacuzzi? Studio Dandelion, in the Green Future Sinaia complex, offers access to the wellness area and a mountain view."
+description: "Looking for accommodation in Sinaia with an indoor pool, sauna and jacuzzi? Studio Dandelion, in the Green Future Sinaia complex, has spa access and a view."
 date: 2026-11-10
 eyebrow: "Stay"
 excerpt: "Heated indoor pool, Finnish sauna and a jacuzzi with mountain views — everything a spa stay in Sinaia should be, in one place."

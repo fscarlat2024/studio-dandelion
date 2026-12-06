@@ -4,7 +4,7 @@ lang: ro
 urlRo: /blog/cazare-sinaia-piscina-spa/
 urlEn: /en/blog/accommodation-sinaia-pool-spa/
 title: "Cazare în Sinaia cu piscină și spa — ghid complet 2026"
-description: "Cauți cazare în Sinaia cu piscină interioară, saună și jacuzzi? Studio Dandelion, în complexul Green Future Sinaia, îți oferă acces la zona wellness și vedere la munte."
+description: "Cauți cazare în Sinaia cu piscină interioară, saună și jacuzzi? Studio Dandelion, din complexul Green Future Sinaia, are acces la wellness și vedere la munte."
 date: 2026-11-10
 eyebrow: "Cazare"
 excerpt: "Piscină interioară încălzită, saună finlandeză și jacuzzi cu vedere la munte — tot ce înseamnă o cazare cu spa în Sinaia, într-un singur loc."

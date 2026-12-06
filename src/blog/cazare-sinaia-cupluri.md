@@ -4,7 +4,7 @@ lang: ro
 urlRo: /blog/cazare-sinaia-cupluri/
 urlEn: /en/blog/sinaia-couples-getaway/
 title: "Cazare în Sinaia pentru cupluri: un weekend romantic la munte"
-description: "Idei pentru un weekend în doi în Sinaia: o garsonieră caldă cu vedere la munte, plimbări la Peleș, apus la Cota 2000, seară la piscină și saună."
+description: "Idei pentru un weekend în doi în Sinaia: o garsonieră caldă cu vedere la munte, plimbări la Peleș, apus la Cota 2000 și o seară liniștită la piscină și saună."
 date: 2026-11-28
 eyebrow: "Pentru doi"
 excerpt: "O garsonieră caldă cu munte la fereastră, castelele dimineața, apusul la Cota 2000 și o seară la piscină și saună. Planul unui weekend în doi."

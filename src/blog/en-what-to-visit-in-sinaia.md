@@ -5,7 +5,7 @@ permalink: /en/blog/what-to-visit-in-sinaia/
 urlRo: /blog/ce-vizitezi-in-sinaia/
 urlEn: /en/blog/what-to-visit-in-sinaia/
 title: "What to visit in Sinaia: Peleș, Pelișor, Bucegi and the Sphinx"
-description: "A guide to the best sights in Sinaia: Peleș Castle, Pelișor, Sinaia Monastery, the Bucegi Mountains, the Sphinx and the Babele. What to see and how to get there."
+description: "A guide to the best sights in Sinaia: Peleș Castle, Pelișor, Sinaia Monastery, the Bucegi Mountains, the Sphinx and the Babele, and how to get to each one."
 date: 2026-11-05
 eyebrow: "Sinaia Guide"
 excerpt: "From the royal castles to the Bucegi plateau with the Sphinx and the Babele — everything worth seeing in Sinaia, in one guide."

@@ -5,7 +5,7 @@ permalink: /en/blog/studio-dandelion-story/
 urlRo: /blog/studio-dandelion-povestea/
 urlEn: /en/blog/studio-dandelion-story/
 title: "Studio Dandelion Sinaia: the story behind the name"
-description: "Why a studio in Sinaia is called Studio Dandelion: the story of the dandelion, childhood wishes and a place made for slowing down."
+description: "Why a studio in Sinaia is called Studio Dandelion: the story of the dandelion, the wishes we made as children and a place built for slowing down a little."
 date: 2026-11-26
 eyebrow: "About us"
 excerpt: "A dandelion under a glass dome, a wall of seeds carried by the wind and one simple idea: a place where you let yourself slow down."

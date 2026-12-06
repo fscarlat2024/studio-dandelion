@@ -4,7 +4,7 @@ lang: ro
 urlRo: /blog/sinaia-cu-copiii/
 urlEn: /en/blog/sinaia-with-kids/
 title: "Sinaia cu copiii: cazare și activități pentru familii"
-description: "Cum organizezi un weekend în Sinaia cu copiii: cazare cu bucătărie și loc pentru 4, castelele, telecabina, piscina interioară și activități pentru zilele cu ploaie."
+description: "Cum organizezi un weekend în Sinaia cu copiii: cazare cu bucătărie și loc pentru 4, castelele, telecabina, piscina interioară și idei pentru zilele ploioase."
 date: 2026-11-25
 eyebrow: "Familii"
 excerpt: "Cazare cu bucătărie și loc pentru patru, castelele dimineața, telecabina, piscina interioară după-amiaza. Un plan de weekend care merge și cu cei mici."

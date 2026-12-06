@@ -4,7 +4,7 @@ lang: ro
 urlRo: /blog/studio-dandelion-povestea/
 urlEn: /en/blog/studio-dandelion-story/
 title: "Studio Dandelion Sinaia: povestea din spatele numelui"
-description: "De ce se numește Studio Dandelion o garsonieră din Sinaia: povestea păpădiei, a dorințelor puse în copilărie și a unui loc gândit pentru a încetini."
+description: "De ce se numește Studio Dandelion o garsonieră din Sinaia: povestea păpădiei, a dorințelor puse în copilărie și a unui loc gândit ca să încetinești puțin."
 date: 2026-11-26
 eyebrow: "Despre noi"
 excerpt: "O păpădie sub un clopot de sticlă, un perete cu semințe purtate de vânt și o idee simplă: un loc unde îți dai voie să încetinești."

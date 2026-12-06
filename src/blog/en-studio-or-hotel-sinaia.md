@@ -5,7 +5,7 @@ permalink: /en/blog/studio-or-hotel-sinaia/
 urlRo: /blog/garsoniera-sau-hotel-sinaia/
 urlEn: /en/blog/studio-or-hotel-sinaia/
 title: "Studio apartment or hotel room in Sinaia? How to choose"
-description: "We compare a holiday studio with a hotel room in Sinaia: space, kitchen, quiet, facilities and price. Who each option suits best."
+description: "We compare a holiday studio with a hotel room in Sinaia: space, kitchen, quiet, facilities and price, and which kind of traveller each option suits best."
 date: 2026-11-27
 eyebrow: "Stay"
 excerpt: "Space, kitchen, quiet and facilities: when a holiday studio beats a hotel room in Sinaia, and when it doesn't."

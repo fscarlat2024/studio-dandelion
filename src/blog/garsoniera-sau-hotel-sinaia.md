@@ -4,7 +4,7 @@ lang: ro
 urlRo: /blog/garsoniera-sau-hotel-sinaia/
 urlEn: /en/blog/studio-or-hotel-sinaia/
 title: "Garsonieră sau cameră de hotel în Sinaia? Ce alegi"
-description: "Comparăm o garsonieră în regim hotelier cu o cameră de hotel în Sinaia: spațiu, bucătărie, liniște, facilități și preț. Pentru cine merită fiecare."
+description: "Comparăm o garsonieră în regim hotelier cu o cameră de hotel în Sinaia: spațiu, bucătărie, liniște, facilități și preț. Pentru cine merită fiecare variantă."
 date: 2026-11-27
 eyebrow: "Cazare"
 excerpt: "Spațiu, bucătărie, liniște și facilități: când e mai bună o garsonieră în regim hotelier decât o cameră de hotel în Sinaia, și când nu."

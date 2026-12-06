@@ -16,8 +16,8 @@ module.exports = {
       : `Sinaia accommodation with pool – Studio Dandelion, near Peleș`),
     tagline: (data) => (data.lang === "ro" ? data.tagline_ro : data.tagline_en),
     description: (data) => (data.lang === "ro"
-      ? "Cazare în Sinaia cu piscină și bistro în complex, în centru și aproape de Castelul Peleș: Studio Dandelion — garsonieră elegantă cu vedere la munte, saună și fitness. Rezervare directă, fără comision, la un preț bun."
-      : "Accommodation in Sinaia with a pool and on-site bistro, in the centre and near Peleș Castle: Studio Dandelion — an elegant mountain-view studio with sauna and gym. Direct booking, no commission, at a fair price."),
+      ? "Studio Dandelion, cazare în Sinaia lângă Peleș: garsonieră cu vedere la munte, piscină, saună și fitness în complex. Rezervare directă, fără comision."
+      : "Studio Dandelion, accommodation in Sinaia near Peleș Castle: a mountain-view studio with pool, sauna and gym in the complex. Book directly, with no commission."),
     capacity: (data) => (data.lang === "ro" ? data.capacity_ro : data.capacity_en),
     roomType: (data) => (data.lang === "ro" ? data.roomType_ro : data.roomType_en),
     metaExtra: (data) => (data.lang === "ro" ? data.metaExtra_ro : data.metaExtra_en),

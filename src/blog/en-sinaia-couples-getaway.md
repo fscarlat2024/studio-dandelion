@@ -5,7 +5,7 @@ permalink: /en/blog/sinaia-couples-getaway/
 urlRo: /blog/cazare-sinaia-cupluri/
 urlEn: /en/blog/sinaia-couples-getaway/
 title: "Accommodation in Sinaia for couples: a romantic mountain weekend"
-description: "Ideas for a weekend for two in Sinaia: a warm studio with a mountain view, Peleș Castle in the morning, sunset at Cota 2000 and an evening at the pool and sauna."
+description: "Ideas for a weekend for two in Sinaia: a warm studio with a mountain view, Peleș Castle in the morning, sunset at Cota 2000 and an evening at the pool or sauna."
 date: 2026-11-28
 eyebrow: "For two"
 excerpt: "A warm studio with the mountains at the window, the castles in the morning, sunset at Cota 2000 and an evening at the pool and sauna."
