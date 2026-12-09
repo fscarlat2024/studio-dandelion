@@ -602,3 +602,17 @@ footer { padding: 3rem 0 2.5rem; color: var(--muted); font-size: .9rem; border-t
 .mg-rev p { margin: 0 0 .6rem; }
 .mg-qr { width: 160px; height: auto; border-radius: 8px; background: #fff; image-rendering: pixelated; }
 .mg-pay-note { margin: .8rem 0 0; color: var(--ink-soft); font-size: .92rem; }
+
+/* Articol: breadcrumb + FAQ (ghid Sinaia) */
+.art-crumbs { display:flex; gap:.5rem; justify-content:center; align-items:center; flex-wrap:wrap; font-size:.8rem; letter-spacing:.03em; color:var(--muted); margin-bottom:.4rem; }
+.art-crumbs a { color:var(--muted); text-decoration:none; }
+.art-crumbs a:hover { color:var(--accent-strong); text-decoration:underline; text-underline-offset:3px; }
+.art-faq { margin-top:2.6rem; border-top:1px solid var(--line); padding-top:1.8rem; }
+.art-faq h2 { font-family:"Spectral",Georgia,serif; color:var(--ink); font-size:1.6rem; line-height:1.2; margin:0 0 1rem; }
+.art-faq details { border:1px solid var(--line); border-radius:12px; background:var(--surface); margin:0 0 .7rem; padding:0 1.1rem; }
+.art-faq summary { cursor:pointer; list-style:none; padding:1rem 0; font-weight:600; color:var(--ink); display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+.art-faq summary::-webkit-details-marker { display:none; }
+.art-faq summary::after { content:"+"; color:var(--accent-strong); font-size:1.4rem; line-height:1; font-weight:400; }
+.art-faq details[open] summary::after { content:"−"; }
+.art-faq details[open] summary { border-bottom:1px solid var(--line); }
+.art-faq details p { margin:0; padding:.9rem 0 1.1rem; color:var(--ink-soft); line-height:1.7; }

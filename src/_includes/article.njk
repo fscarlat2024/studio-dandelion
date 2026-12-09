@@ -6,9 +6,16 @@ lang: ro
 {% set guide = "Sinaia Guide" if isEn else "Ghid Sinaia" %}
 {% set posts = collections.blogEn if isEn else collections.blogRo %}
 {% set bookUrl = "/en/booking/" if isEn else "/rezervare/" %}
+{% set homeUrl = "/en/" if isEn else "/" %}
+{% set blogUrl = "/en/blog/" if isEn else "/blog/" %}
 <main class="page-hero page-hero-center art-head">
   <div class="wrap">
-    <a href="{{ '/en/blog/' if isEn else '/blog/' }}" class="back-pill">← {{ guide }}</a>
+    <nav class="art-crumbs" aria-label="{{ 'Breadcrumb' if isEn else 'Navigare' }}">
+      <a href="{{ homeUrl }}">{{ "Home" if isEn else "Acasă" }}</a>
+      <span aria-hidden="true">/</span>
+      <a href="{{ blogUrl }}">{{ guide }}</a>
+    </nav>
+    <a href="{{ blogUrl }}" class="back-pill">← {{ guide }}</a>
     <span class="eyebrow">{{ eyebrow or guide }}</span>
     <h1 style="text-align:center;margin:1rem auto;max-width:22ch">{{ title }}</h1>
     {% if date %}<p class="art-date">{% if isEn %}{{ date | enDate }}{% else %}{{ date | roDate }}{% endif %}</p>{% endif %}
@@ -23,6 +30,18 @@ lang: ro
   <div class="wrap">
     <div class="article-body rich">
       {{ content | safe }}
+
+      {% if faq and faq.length %}
+      <section class="art-faq" id="intrebari">
+        <h2>{{ "Frequently asked questions" if isEn else "Întrebări frecvente" }}</h2>
+        {% for q in faq %}
+        <details>
+          <summary>{% if isEn %}{{ q.q_en }}{% else %}{{ q.q_ro }}{% endif %}</summary>
+          <p>{% if isEn %}{{ q.a_en }}{% else %}{{ q.a_ro }}{% endif %}</p>
+        </details>
+        {% endfor %}
+      </section>
+      {% endif %}
     </div>
   </div>
 </article>
@@ -33,7 +52,7 @@ lang: ro
       {% if isEn %}
       <span class="pill">Direct booking · no commission</span>
       <h2>Come to Studio Dandelion</h2>
-      <p>A bright studio with mountain view in the Green Future Sinaia complex — indoor pool, sauna and jacuzzi just steps away.</p>
+      <p>A bright studio with mountain view in Sinaia — indoor pool, sauna and jacuzzi just steps away.</p>
       <div class="cta-row">
         <a href="{{ bookUrl }}" class="btn btn-ochre btn-lg">Check availability</a>
         <a href="https://wa.me/40742083362" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Message on WhatsApp</a>
@@ -41,7 +60,7 @@ lang: ro
       {% else %}
       <span class="pill">Rezervare directă · fără comision</span>
       <h2>Vino la Studio Dandelion</h2>
-      <p>Garsonieră cu vedere la munte în complexul Green Future Sinaia — piscină interioară, saună și jacuzzi la câțiva pași.</p>
+      <p>Garsonieră cu vedere la munte în Sinaia — piscină interioară, saună și jacuzzi la câțiva pași.</p>
       <div class="cta-row">
         <a href="{{ bookUrl }}" class="btn btn-ochre btn-lg">Vezi disponibilitatea</a>
         <a href="https://wa.me/40742083362" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Scrie pe WhatsApp</a>
@@ -70,14 +89,26 @@ lang: ro
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "{{ title }}",
-  "description": "{{ description }}",
-  "image": "{{ site.url }}{{ ogImage }}",
-  "datePublished": "{% if isEn %}{{ date | enDate }}{% else %}{{ date | roDate }}{% endif %}",
-  "inLanguage": "{{ lang }}",
-  "author": { "@type": "Organization", "name": "Studio Dandelion" },
-  "publisher": { "@type": "Organization", "name": "Studio Dandelion", "logo": { "@type": "ImageObject", "url": "{{ site.url }}/assets/img/brand/logo-gold.png" } },
-  "mainEntityOfPage": "{{ site.url }}{{ page.url }}"
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": {{ title | dump | safe }},
+      "description": {{ description | dump | safe }},
+      "image": "{{ site.url }}{{ ogImage }}",
+      "datePublished": "{% if isEn %}{{ date | enDate }}{% else %}{{ date | roDate }}{% endif %}",
+      "inLanguage": "{{ lang }}",
+      "author": { "@type": "Organization", "name": "Studio Dandelion", "url": "{{ site.url }}" },
+      "publisher": { "@type": "Organization", "name": "Studio Dandelion", "logo": { "@type": "ImageObject", "url": "{{ site.url }}/assets/img/brand/logo-gold.png" } },
+      "mainEntityOfPage": "{{ site.url }}{{ page.url }}"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": {{ ("Home" if isEn else "Acasă") | dump | safe }}, "item": "{{ site.url }}{{ homeUrl }}" },
+        { "@type": "ListItem", "position": 2, "name": {{ guide | dump | safe }}, "item": "{{ site.url }}{{ blogUrl }}" },
+        { "@type": "ListItem", "position": 3, "name": {{ title | dump | safe }}, "item": "{{ site.url }}{{ page.url }}" }
+      ]
+    }
+  ]
 }
 </script>
