@@ -10,7 +10,7 @@
     ro: {
       checkin: "Sosire", checkout: "Plecare", pick: "Alege data", adults: "Adulți", children: "Copii", kidsSub: "sub 2 ani gratuit · peste 14 ani = adult", childAge: (n) => `Vârsta copilului ${n}`, ageOpt: (a) => (a === 0 ? "sub 2 ani" : `${a} ani`), agesHint: "Alege vârsta fiecărui copil.",
       pickDates: "Alege data sosirii și a plecării în calendar.", pickOut: "Alege acum data plecării.",
-      nights: (n) => (n === 1 ? "1 noapte" : `${n} nopți`), cleaning: "Curățenie", total: "Total", club: (l, p) => `Reducere ${l} (${p}%)`,
+      nights: (n) => (n === 1 ? "1 noapte" : `${n} nopți`), cleaning: "Curățenie", extrasTitle: "Opțional", perStay: "pe sejur", perNightShort: "pe noapte", perPersonNight: "de persoană / noapte", yourStay: "Sejurul tău", guestsL: "Oaspeți", guestsN: (n) => (n === 1 ? "1 persoană" : `${n} persoane`), total: "Total", club: (l, p) => `Reducere ${l} (${p}%)`,
       joinHint: "Cu un cont Green Future Club, rezervarea îți aduce reduceri la sejururile viitoare.", join: "Creează cont",
       perNight: "lei / noapte", from: "de la", minStay: (n) => `Sejur minim: ${n} nopți`,
       next: "Continuă", bookNow: "Rezervă acum", request: "Trimite cererea de rezervare", back: "Înapoi",
@@ -42,7 +42,7 @@
     en: {
       checkin: "Check-in", checkout: "Check-out", pick: "Select date", adults: "Adults", children: "Children", kidsSub: "under 2 free · over 14 = adult", childAge: (n) => `Age of child ${n}`, ageOpt: (a) => (a === 0 ? "under 2" : `${a} years`), agesHint: "Please choose the age of each child.",
       pickDates: "Select your check-in and check-out dates in the calendar.", pickOut: "Now select your check-out date.",
-      nights: (n) => (n === 1 ? "1 night" : `${n} nights`), cleaning: "Cleaning", total: "Total", club: (l, p) => `${l} discount (${p}%)`,
+      nights: (n) => (n === 1 ? "1 night" : `${n} nights`), cleaning: "Cleaning", extrasTitle: "Optional", perStay: "per stay", perNightShort: "per night", perPersonNight: "per person / night", yourStay: "Your stay", guestsL: "Guests", guestsN: (n) => (n === 1 ? "1 guest" : `${n} guests`), total: "Total", club: (l, p) => `${l} discount (${p}%)`,
       joinHint: "With a Green Future Club account, this booking earns you discounts on future stays.", join: "Create account",
       perNight: "lei / night", from: "from", minStay: (n) => `Minimum stay: ${n} nights`,
       next: "Continue", bookNow: "Book now", request: "Send booking request", back: "Back",
@@ -97,9 +97,12 @@
     return typeof m === "function" ? m(e) : m || T.generic;
   };
 
-  const state = { property: null, days: new Map(), first: null, last: null, month: null, checkin: null, checkout: null, adults: 2, children: 0, ages: [], quote: null, step: "dates", error: "" };
+  const state = { property: null, days: new Map(), first: null, last: null, month: null, checkin: null, checkout: null, adults: 2, children: 0, ages: [], extras: [], quote: null, step: "dates", error: "" };
   const calEl = h("div", { class: "bk-cal" });
   const sideEl = h("aside", { class: "bk-side", "aria-live": "polite" });
+  // pe ecran lat: sub calendar sta rezumatul rezervarii (date, oaspeti, pret, conditii)
+  const sumEl = h("div", { class: "bk-summary" });
+  const leftEl = h("div", { class: "bk-left" }, calEl, sumEl);
 
   function monthKey(d) { return d.slice(0, 7); }
   function shiftMonth(m, n) {
@@ -209,7 +212,8 @@
   async function loadQuote() {
     const r = await fetch(API + "/api/quote", {
       method: "POST", headers: { "content-type": "application/json", ...authHeader() },
-      body: JSON.stringify({ slug: root.dataset.slug, checkin: state.checkin, checkout: state.checkout, guests: counted() }),
+      body: JSON.stringify({ slug: root.dataset.slug, checkin: state.checkin, checkout: state.checkout, guests: counted(), adults: state.adults,
+        childrenAges: state.ages.filter((a) => a !== "").map(Number), extras: state.extras }),
     }).catch(() => null);
     const data = r ? await r.json().catch(() => ({})) : {};
     state.quote = r && r.ok && data.available ? data : null;
@@ -234,6 +238,7 @@
       h("div", null, h("span", null, T.nights(q.nights)), h("span", null, `${q.subtotal} lei`)),
       q.discount ? h("div", { class: "bk-discount" }, h("span", null, q.offerTitle ? `${q.offerTitle} (${q.discountPct}%)` : T.club(q.level === "gold" ? "Gold" : "Silver", q.discountPct)), h("span", null, `-${q.discount} lei`)) : null,
       q.cleaningFee ? h("div", null, h("span", null, T.cleaning), h("span", null, `${q.cleaningFee} lei`)) : null,
+      ...(q.extras || []).map((x) => h("div", null, h("span", null, x.name), h("span", null, `${x.amount} lei`))),
       h("div", { class: "bk-total" }, h("span", null, T.total), h("b", null, `${q.total} lei`)));
   }
   function notes() {
@@ -242,6 +247,31 @@
       h("li", null, p.stripeEnabled ? T.payNoteChoice : T.payNote),
       h("li", null, p.instantBook ? T.instantNote : T.requestNote),
       h("li", null, T.cancelNote(p.freeCancelDays)));
+  }
+  // optiuni pe care oaspetele le bifeaza (mic dejun, demipensiune); mesele se exclud intre ele
+  function extrasPicker() {
+    const fees = state.property.extraFees || [];
+    if (!fees.length) return null;
+    return h("div", { class: "bk-extras" }, h("small", { class: "bk-step-sub" }, T.extrasTitle),
+      ...fees.map((x, i) => h("label", null,
+        h("input", { type: "checkbox", checked: state.extras.includes(i), on: { change: (ev) => {
+          const keep = x.per === "person_night" ? state.extras.filter((k) => fees[k]?.per !== "person_night") : state.extras;
+          state.extras = ev.target.checked ? [...keep, i] : state.extras.filter((k) => k !== i);
+          if (state.checkout) loadQuote(); else renderSide();
+        } } }),
+        h("span", null, `${x.name} · ${x.amount} lei ${x.per === "night" ? T.perNightShort : x.per === "person_night" ? T.perPersonNight : T.perStay}`))));
+  }
+  const narrow = (el) => { if (el) el.classList.add("bk-narrow"); return el; };
+  function renderSummary() {
+    const p = state.property, q = state.quote;
+    sumEl.replaceChildren(...[
+      h("div", { class: "bk-sum-head" }, h("div", null, h("small", null, T.yourStay), h("b", null, "Studio Dandelion"))),
+      h("div", { class: "bk-sum-facts" },
+        h("div", null, h("small", null, T.checkin), h("b", null, state.checkin ? longDate(state.checkin) : "—")),
+        h("div", null, h("small", null, T.checkout), h("b", null, state.checkout ? longDate(state.checkout) : "—")),
+        h("div", null, h("small", null, T.guestsL), h("b", null, T.guestsN(state.adults + state.children)))),
+      q ? priceLines() : h("p", { class: "bk-hint" }, !state.checkin ? T.pickDates : !state.checkout ? T.pickOut : `${T.from} ${p.basePrice} ${T.perNight}`),
+      notes()].filter(Boolean));
   }
   const errorBox = () => (state.error ? h("p", { class: "bk-err", role: "alert" }, state.error) : null);
 
@@ -254,13 +284,14 @@
       h("div", { class: "bk-dates" },
         h("div", null, h("small", null, T.checkin), h("b", null, state.checkin ? longDate(state.checkin) : T.pick)),
         h("div", null, h("small", null, T.checkout), h("b", null, state.checkout ? longDate(state.checkout) : T.pick))),
-      stepper(T.adults, "adults", 1), stepper(T.children, "children", 0), agePickers(),
+      stepper(T.adults, "adults", 1), stepper(T.children, "children", 0), agePickers(), extrasPicker(),
       !agesDone() ? h("p", { class: "bk-hint" }, T.agesHint) : null,
       hint ? h("p", { class: "bk-hint" }, hint) : null,
       p.minNights > 1 && !state.checkout ? h("p", { class: "bk-hint" }, T.minStay(p.minNights)) : null,
-      errorBox(), priceLines(),
+      errorBox(), narrow(priceLines()),
       h("button", { type: "button", class: "btn btn-primary btn-lg bk-go", disabled: !state.quote || !agesDone(), on: { click: () => { state.step = "form"; state.error = ""; renderSide(); } } }, T.next),
-      notes()].filter(Boolean));
+      narrow(notes())].filter(Boolean));
+    renderSummary();
   }
 
   const field = (label, name, attrs) => h("label", { class: "bk-field" }, h("span", null, label), h("input", { name, required: true, ...attrs }));
@@ -269,7 +300,7 @@
     const p = state.property;
     const form = h("form", { class: "bk-form", on: { submit } },
       h("button", { type: "button", class: "bk-back", on: { click: () => { state.step = "dates"; state.error = ""; renderSide(); } } }, `‹ ${T.back}`),
-      h("p", { class: "bk-sum" }, `${longDate(state.checkin)} – ${longDate(state.checkout)}`), priceLines(),
+      narrow(h("p", { class: "bk-sum" }, `${longDate(state.checkin)} – ${longDate(state.checkout)}`)), narrow(priceLines()),
       guestToken ? null : h("p", { class: "bk-join" }, T.joinHint, " ", h("a", { href: lang === "en" ? "/en/account/" : "/cont/" }, T.join)),
       field(T.name, "name", { autocomplete: "name", maxlength: "100", value: member?.name }),
       field(T.email, "email", { type: "email", autocomplete: "email", maxlength: "200", value: member?.email }),
@@ -289,8 +320,9 @@
       h("label", { class: "bk-check" }, h("input", { type: "checkbox", name: "accept", required: true }), h("span", null, T.accept)),
       errorBox(),
       h("button", { type: "submit", class: "btn btn-primary btn-lg bk-go" }, p.instantBook ? T.bookNow : T.request),
-      notes());
+      narrow(notes()));
     sideEl.replaceChildren(form);
+    renderSummary();
   }
 
   async function submit(ev) {
@@ -303,7 +335,7 @@
     const r = await fetch(API + "/api/bookings", {
       method: "POST", headers: { "content-type": "application/json", ...authHeader() },
       body: JSON.stringify({
-        slug: root.dataset.slug, checkin: state.checkin, checkout: state.checkout, adults: state.adults, children: state.children, childrenAges: state.ages.map(Number), lang,
+        slug: root.dataset.slug, checkin: state.checkin, checkout: state.checkout, adults: state.adults, children: state.children, childrenAges: state.ages.map(Number), extras: state.extras, lang,
         name: f.get("name"), email: f.get("email"), phone: f.get("phone"), note: f.get("note"), website: f.get("website"), accept: f.get("accept") === "on", pushToken: window.GF_NATIVE_PUSH?.token, payNow: f.get("payMethod") === "now",
       }),
     }).catch(() => null);
@@ -329,7 +361,7 @@
     }
     // daca apartamentul cere plata online cu cardul, cream sesiunea Stripe si redirectam
     if (b.requiresPayment) {
-      calEl.hidden = true;
+      leftEl.hidden = true;
       root.classList.add("is-done");
       const payingTxt = lang === "en" ? "Redirecting to secure payment…" : "Te redirecționez către pagina de plată securizată…";
       sideEl.replaceChildren(
@@ -371,7 +403,7 @@
     }
     const path = lang === "en" ? "/en/booking/" : "/rezervare/";
     const link = `${path}?cod=${encodeURIComponent(b.code)}&t=${encodeURIComponent(b.token)}`;
-    calEl.hidden = true;
+    leftEl.hidden = true;
     root.classList.add("is-done");
     sideEl.replaceChildren(
       h("div", { class: "bk-done" }, h("div", { class: "bk-tick", "aria-hidden": "true" }, "✓"),
@@ -400,7 +432,7 @@
     if (!(await loadCalendar())) return;
     state.adults = Math.min(2, state.property.capacity);
     root.hidden = false;
-    root.replaceChildren(calEl, sideEl);
+    root.replaceChildren(leftEl, sideEl);
     document.querySelectorAll("[data-direct-hide]").forEach((el) => { el.hidden = true; });
     document.querySelectorAll("[data-direct-show]").forEach((el) => { el.hidden = false; });
 

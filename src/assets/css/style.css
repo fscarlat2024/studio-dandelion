@@ -616,3 +616,21 @@ footer { padding: 3rem 0 2.5rem; color: var(--muted); font-size: .9rem; border-t
 .art-faq details[open] summary::after { content:"−"; }
 .art-faq details[open] summary { border-bottom:1px solid var(--line); }
 .art-faq details p { margin:0; padding:.9rem 0 1.1rem; color:var(--ink-soft); line-height:1.7; }
+
+/* rezumatul sejurului sub calendar (ecran lat) + optiuni mese */
+.bk-left { display: grid; gap: 1.4rem; min-width: 0; }
+.bk-summary { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem 1.4rem; box-shadow: var(--shadow); display: grid; gap: 1rem; }
+.bk-sum-head small, .bk-sum-facts small { display: block; font-size: .7rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.bk-sum-head b { font-family: "Cormorant Garamond", serif; font-size: 1.4rem; font-weight: 600; line-height: 1.15; }
+.bk-sum-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.bk-sum-facts > div { padding: .6rem .8rem; }
+.bk-sum-facts > div + div { border-left: 1px solid var(--line); }
+.bk-sum-facts b { font-size: .92rem; font-weight: 600; }
+.bk-summary .bk-lines { font-size: 1rem; }
+.bk-summary .bk-total b { font-family: "Cormorant Garamond", serif; font-size: 1.6rem; }
+.bk-summary .bk-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.6rem; border-top: 1px solid var(--line); padding-top: .9rem; }
+.bk-extras { display: grid; gap: .4rem; margin: .4rem 0; }
+.bk-extras label { display: flex; gap: .5rem; align-items: center; font-size: .92rem; }
+@media (min-width: 861px) { .bk-narrow { display: none !important; } }
+@media (min-width: 861px) and (min-height: 860px) { .bk-left { position: sticky; top: 24px; } }
+@media (max-width: 860px) { .bk-summary { display: none; } }
