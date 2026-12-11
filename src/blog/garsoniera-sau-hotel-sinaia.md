@@ -41,7 +41,7 @@ Când cauți cazare în Sinaia, ai două variante mari: un hotel clasic sau un a
 
 ## Cel mai bun din ambele
 
-Există și varianta de mijloc: o garsonieră într-o clădire care are facilități de hotel. [Studio Dandelion](/) e o garsonieră luminoasă, cu vedere la munte, bucătărie utilată și baie modernă, în complexul Green Future Sinaia, unde sunt piscina interioară, saunele, jacuzzi-ul și sala de forță ale Attitude Wellness (contra cost), plus un bistro în clădire.
+Există și varianta de mijloc: o garsonieră într-o clădire care are facilități de hotel. [Studio Dandelion](/) e o garsonieră luminoasă, cu vedere la munte, bucătărie utilată și baie modernă, în complexul Green Future Sinaia, unde sunt piscina interioară, saunele, cada cu hidromasaj și sala de forță ale Attitude Wellness (contra cost), plus un bistro în clădire.
 
 Primești garsoniera ta, cu intimitate și bucătărie, dar la două etaje ai piscină și saună. Iar dacă ai o întrebare, vorbești direct cu gazda, pe WhatsApp, nu cu un call center.
 

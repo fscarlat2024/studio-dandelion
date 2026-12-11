@@ -30,9 +30,9 @@ faq:
     q_en: "How do I get up to the slopes from town?"
     a_en: "The gondola from Sinaia takes you to Cota 1400, then the Carp gondola and the cable car reach Cota 2000. Up top, chairlifts serve the rest of the slopes."
   - q_ro: "Unde mă relaxez după o zi la schi?"
-    a_ro: "La Studio Dandelion ai acces, contra cost, la piscina interioară, jacuzzi și saună."
+    a_ro: "La Studio Dandelion ai acces, contra cost, la piscina interioară, cadă cu hidromasaj și saună."
     q_en: "Where can I relax after a day on the slopes?"
-    a_en: "At Studio Dandelion you have paid access to the complex's wellness area: a heated indoor pool, jacuzzi and sauna — perfect after a day on the slopes."
+    a_en: "At Studio Dandelion you have paid access to the complex's wellness area: a heated indoor pool, hydromassage tub and sauna — perfect after a day on the slopes."
 ---
 
 Sinaia is one of Romania's best-known ski destinations. The slopes start high up, at **Cota 2000**, and run down to **Cota 1000**, close to town. There are also slopes in **Valea Soarelui** and **Valea Dorului**. In short: there's something for every level, and in the evening you're quickly back in town.
@@ -62,7 +62,7 @@ If you're bringing children or skiing for the first time, a lesson with an instr
 
 ## A base close to the slopes, with a warm pool for the evening
 
-**Studio Dandelion** is a bright studio with a mountain view, steps from Sinaia's centre and the gondola. After a day on the slopes you have access (at an extra charge) to the complex's wellness area — a **heated indoor pool, jacuzzi and sauna** — exactly what tired muscles need.
+**Studio Dandelion** is a bright studio with a mountain view, steps from Sinaia's centre and the gondola. After a day on the slopes you have access (at an extra charge) to the complex's wellness area — a **heated indoor pool, hydromassage tub and sauna** — exactly what tired muscles need.
 
 The fully equipped kitchen lets you cook something warm without stepping back out into the cold, and rates start from **350 lei per night**, with **direct booking and no commission**.
 

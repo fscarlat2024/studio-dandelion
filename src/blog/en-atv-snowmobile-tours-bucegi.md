@@ -58,7 +58,7 @@ At **Studio Dandelion** we're happy to help you organise your activities: we rec
 
 ## Your base at the foot of the mountain
 
-After a day of adventure, come back to a warm studio with a **mountain view**, an equipped kitchen and access to the complex's wellness area — indoor pool, sauna and jacuzzi, perfect for recovering.
+After a day of adventure, come back to a warm studio with a **mountain view**, an equipped kitchen and access to the complex's wellness area — indoor pool, sauna and hydromassage tub, perfect for recovering.
 
 Rates start from **350 lei per night**, direct booking with **no commission**.
 

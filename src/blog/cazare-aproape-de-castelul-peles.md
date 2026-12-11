@@ -35,7 +35,7 @@ Pe lângă poziția excelentă, garsoniera îți oferă confortul de care ai nev
 - **vedere la munte** de pe balcon;
 - bucătărie utilată, dacă vrei să-ți pregătești singur micul dejun;
 - **2+2 persoane** — pat matrimonial și canapea extensibilă;
-- acces la zona wellness a complexului: piscină interioară, saună și jacuzzi (contra cost);
+- acces la zona wellness a complexului: piscină interioară, saună și cadă cu hidromasaj (contra cost);
 - parcare gratuită.
 
 Este alegerea potrivită atât pentru cupluri, cât și pentru familii care vor să combine vizitele culturale cu puțină relaxare.

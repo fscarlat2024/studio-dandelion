@@ -41,7 +41,7 @@ The centre of Sinaia is worth a stroll: **Dimitrie Ghica Park**, the Casino, the
 
 ## Where to stay while you explore
 
-To have all these sights within easy reach, you need a well-located base. **Studio Dandelion**, our studio in the Green Future Sinaia complex, is close to the centre, to Peleș and to the cable car, with a **mountain view**, an equipped kitchen and access to a wellness area with an indoor pool, sauna and jacuzzi.
+To have all these sights within easy reach, you need a well-located base. **Studio Dandelion**, our studio in the Green Future Sinaia complex, is close to the centre, to Peleș and to the cable car, with a **mountain view**, an equipped kitchen and access to a wellness area with an indoor pool, sauna and hydromassage tub.
 
 Rates start from **350 lei per night**, and booking is **direct, with no commission**.
 

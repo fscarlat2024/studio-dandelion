@@ -40,7 +40,7 @@ Centrul Sinaiei merită o plimbare: **Parcul Dimitrie Ghica**, Cazinoul, strădu
 
 ## Unde stai cât timp explorezi
 
-Pentru a avea toate aceste obiective la îndemână, ai nevoie de o cazare bine poziționată. **Studio Dandelion**, garsoniera noastră din complexul Green Future Sinaia, este aproape de centru, de Peleș și de telecabină, cu **vedere la munte**, bucătărie utilată și acces la o zonă wellness cu piscină interioară, saună și jacuzzi.
+Pentru a avea toate aceste obiective la îndemână, ai nevoie de o cazare bine poziționată. **Studio Dandelion**, garsoniera noastră din complexul Green Future Sinaia, este aproape de centru, de Peleș și de telecabină, cu **vedere la munte**, bucătărie utilată și acces la o zonă wellness cu piscină interioară, saună și cadă cu hidromasaj.
 
 Prețul pornește de la **350 lei pe noapte**, iar rezervarea se face **direct, fără comision**.
 

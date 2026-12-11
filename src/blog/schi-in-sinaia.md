@@ -29,9 +29,9 @@ faq:
     q_en: "How do I get up to the slopes from town?"
     a_en: "The gondola from Sinaia takes you to Cota 1400, then the Carp gondola and the cable car reach Cota 2000. Up top, chairlifts serve the rest of the slopes."
   - q_ro: "Unde mă relaxez după o zi la schi?"
-    a_ro: "La Studio Dandelion ai acces, contra cost, la zona de wellness a complexului: piscină interioară încălzită, jacuzzi și saună — perfecte după o zi pe pârtie."
+    a_ro: "La Studio Dandelion ai acces, contra cost, la zona de wellness a complexului: piscină interioară încălzită, cadă cu hidromasaj și saună — perfecte după o zi pe pârtie."
     q_en: "Where can I relax after a day on the slopes?"
-    a_en: "At Studio Dandelion you have paid access to the complex's wellness area: a heated indoor pool, jacuzzi and sauna — perfect after a day on the slopes."
+    a_en: "At Studio Dandelion you have paid access to the complex's wellness area: a heated indoor pool, hydromassage tub and sauna — perfect after a day on the slopes."
 ---
 
 Sinaia este unul dintre cele mai cunoscute locuri de schi din România. Pârtiile pornesc de sus, de la **Cota 2000**, și coboară până la **Cota 1000**, aproape de oraș. Mai sunt pârtii și în **Valea Soarelui** și în **Valea Dorului**. Pe scurt: ai unde schia indiferent de nivel, iar seara te întorci repede în oraș.
@@ -61,7 +61,7 @@ Dacă vii cu copiii sau schiezi pentru prima dată, o lecție cu monitorul în p
 
 ## Cazare aproape de pârtie, cu piscină caldă pentru seară
 
-**Studio Dandelion** este o garsonieră luminoasă cu vedere la munte, la câțiva pași de centrul Sinaiei și de gondolă. După o zi pe pârtie, ai acces (contra cost) la zona de wellness a complexului — **piscină interioară încălzită, jacuzzi și saună** — exact ce îți trebuie pentru mușchii obosiți.
+**Studio Dandelion** este o garsonieră luminoasă cu vedere la munte, la câțiva pași de centrul Sinaiei și de gondolă. După o zi pe pârtie, ai acces (contra cost) la zona de wellness a complexului — **piscină interioară încălzită, cadă cu hidromasaj și saună** — exact ce îți trebuie pentru mușchii obosiți.
 
 Bucătăria complet utilată îți permite să gătești ceva cald fără să mai ieși în frig, iar prețul pornește de la **350 lei pe noapte**, cu rezervare **directă, fără comision**.
 

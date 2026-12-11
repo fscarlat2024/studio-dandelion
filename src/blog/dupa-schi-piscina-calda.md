@@ -4,18 +4,18 @@ lang: ro
 urlRo: /blog/dupa-schi-piscina-calda/
 urlEn: /en/blog/apres-ski-pool-spa/
 title: "După o zi la schi, o piscină caldă e tot ce-ți trebuie"
-description: "După o zi pe pârtiile din Sinaia, apa caldă a piscinei, sauna și jacuzzi-ul fac diferența. Cum arată seara de după schi la o cazare cu wellness în complex."
+description: "După o zi pe pârtiile din Sinaia, apa caldă a piscinei, sauna și cada cu hidromasaj fac diferența. Cum arată seara de după schi la o cazare cu wellness în complex."
 date: 2026-12-09
 eyebrow: "După schi"
-excerpt: "Picioare grele, obraji roșii de frig, clăparii scoși în sfârșit — apoi piscina caldă, sauna și jacuzzi. Seara perfectă de după o zi pe pârtie."
+excerpt: "Picioare grele, obraji roșii de frig, clăparii scoși în sfârșit — apoi piscina caldă, sauna și cadă cu hidromasaj. Seara perfectă de după o zi pe pârtie."
 ogImage: /assets/img/complex/jacuzzi.jpg
-imageAlt: "Jacuzzi cu apă caldă în zona de wellness a complexului din Sinaia"
-keywords: "dupa schi sinaia, cazare sinaia cu piscina, piscina interioara sinaia, spa dupa schi, cazare sinaia wellness, jacuzzi sinaia"
+imageAlt: "Cadă cu hidromasaj cu apă caldă în zona de wellness a complexului din Sinaia"
+keywords: "dupa schi sinaia, cazare sinaia cu piscina, piscina interioara sinaia, spa dupa schi, cazare sinaia wellness, hidromasaj sinaia"
 faq:
   - q_ro: "Unde mă relaxez după schi în Sinaia?"
-    a_ro: "La Studio Dandelion ai acces, contra cost, la zona de wellness din aceeași clădire: piscină interioară încălzită, saună și jacuzzi, cu vedere la munte."
+    a_ro: "La Studio Dandelion ai acces, contra cost, la zona de wellness din aceeași clădire: piscină interioară încălzită, saună și cadă cu hidromasaj, cu vedere la munte."
     q_en: "Where can I relax after skiing in Sinaia?"
-    a_en: "At Studio Dandelion you have paid access to the wellness area in the same building: a heated indoor pool, sauna and jacuzzi, with a mountain view."
+    a_en: "At Studio Dandelion you have paid access to the wellness area in the same building: a heated indoor pool, sauna and hydromassage tub, with a mountain view."
   - q_ro: "E bine să intru în saună după schi?"
     a_ro: "Căldura ajută mușchii obosiți să se relaxeze. Bea apă înainte, stai câte 10–15 minute și fă pauze. Dacă ai probleme de inimă sau tensiune, întreabă întâi medicul."
     q_en: "Is it good to use the sauna after skiing?"
@@ -43,7 +43,7 @@ După apă vine **sauna finlandeză**, unde căldura uscată ajunge până în m
 - fă pauze între ture;
 - dacă ai probleme cu inima sau tensiunea, întreabă întâi medicul.
 
-## La final, jacuzzi
+## La final, cada cu hidromasaj
 
 Bulele calde masează exact locurile care te dor: gambele, spatele, umerii. E momentul în care povestiți cine a căzut, care pârtie a fost cea mai frumoasă și unde mergeți mâine.
 
@@ -53,7 +53,7 @@ Urci înapoi în garsonieră, tot cald. Gătești ceva simplu în bucătăria co
 
 ## Bine de știut
 
-- Accesul la **piscină, saună și jacuzzi** se face contra cost, cu intrare de o zi sau abonament.
+- Accesul la **piscină, saună și cadă cu hidromasaj** se face contra cost, cu intrare de o zi sau abonament.
 - Prosoapele și halatele se pot închiria.
 - Despre pârtii, închirieri și monitori citește ghidul nostru de [schi în Sinaia](/blog/schi-in-sinaia/).
 

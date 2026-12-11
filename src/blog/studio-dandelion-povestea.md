@@ -37,7 +37,7 @@ Studio Dandelion s-a născut din sentimentul acela. L-am gândit ca pe un loc un
 - Smart TV și Wi-Fi rapid;
 - lenjerie și prosoape incluse.
 
-Iar în clădire sunt piscina interioară, saunele, jacuzzi-ul și sala de forță ale Attitude Wellness (contra cost), plus un bistro.
+Iar în clădire sunt piscina interioară, saunele, cada cu hidromasaj și sala de forță ale Attitude Wellness (contra cost), plus un bistro.
 
 ## Ce spun oaspeții
 

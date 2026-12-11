@@ -41,7 +41,7 @@ Când plouă, nimic nu te grăbește. Un [brunch](/blog/unde-mananci-in-sinaia/)
 Ploaia afară, apă caldă înăuntru. La **Studio Dandelion** ai acces (contra cost) la zona de wellness a complexului, chiar în clădire:
 
 - **piscina interioară** încălzită, cu vedere la munte;
-- **saună** și **jacuzzi**;
+- **saună** și **cadă cu hidromasaj**;
 - **sală de fitness**, dacă vrei să te miști.
 
 Nu ieși în ploaie: totul e la câțiva pași de cameră. Mai multe în ghidul [după schi, piscina caldă](/blog/dupa-schi-piscina-calda/).

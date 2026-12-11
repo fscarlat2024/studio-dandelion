@@ -45,7 +45,7 @@ If you'd rather cook, the studio has a **fully equipped kitchen** with an espres
 
 ## About Studio Dandelion
 
-A bright studio in the **Green Future Sinaia** complex, with a mountain view, for **2+2 guests** (double bed and sofa bed). The building has a heated indoor pool, jacuzzi, sauna and gym, available for a fee.
+A bright studio in the **Green Future Sinaia** complex, with a mountain view, for **2+2 guests** (double bed and sofa bed). The building has a heated indoor pool, hydromassage tub, sauna and gym, available for a fee.
 
 [Pick your dates and see the price with meals →](/en/booking/)
 

@@ -36,7 +36,7 @@ Urcați cu telecabina la **Cota 1400** și apoi la **Cota 2000**. Vara sunt tras
 
 ## Seara: apă caldă și liniște
 
-Studio Dandelion e în complexul Green Future Sinaia, unde la Attitude Wellness sunt piscina interioară, saunele și jacuzzi-ul. După o zi pe munte, o oră acolo e cea mai bună încheiere. Accesul se plătește separat; detalii în [articolul despre piscină și spa](/blog/cazare-sinaia-piscina-spa/).
+Studio Dandelion e în complexul Green Future Sinaia, unde la Attitude Wellness sunt piscina interioară, saunele și cada cu hidromasaj. După o zi pe munte, o oră acolo e cea mai bună încheiere. Accesul se plătește separat; detalii în [articolul despre piscină și spa](/blog/cazare-sinaia-piscina-spa/).
 
 Apoi urcați înapoi în garsonieră, cu munții în întuneric la fereastră.
 

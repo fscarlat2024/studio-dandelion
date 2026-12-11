@@ -44,7 +44,7 @@ Dacă preferi să gătești singur, garsoniera are **bucătărie complet utilat�
 
 ## Despre Studio Dandelion
 
-O garsonieră luminoasă în complexul **Green Future Sinaia**, cu vedere la munte, pentru **2+2 persoane** (pat matrimonial și canapea extensibilă). În aceeași clădire ai piscină interioară încălzită, jacuzzi, saună și sală de fitness, cu acces contra cost.
+O garsonieră luminoasă în complexul **Green Future Sinaia**, cu vedere la munte, pentru **2+2 persoane** (pat matrimonial și canapea extensibilă). În aceeași clădire ai piscină interioară încălzită, cadă cu hidromasaj, saună și sală de fitness, cu acces contra cost.
 
 [Alege datele și vezi prețul cu masa inclusă →](/rezervare/)
 

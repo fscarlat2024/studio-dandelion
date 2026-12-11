@@ -36,7 +36,7 @@ Besides the excellent location, the studio gives you the comfort you need after 
 - a **mountain view** from the balcony;
 - an equipped kitchen, if you'd like to make your own breakfast;
 - **2+2 guests** — a double bed and a sofa bed;
-- access to the complex's wellness area: indoor pool, sauna and jacuzzi (extra fee);
+- access to the complex's wellness area: indoor pool, sauna and hydromassage tub (extra fee);
 - free parking.
 
 It's the right choice for couples as well as families who want to combine cultural visits with a bit of relaxation.

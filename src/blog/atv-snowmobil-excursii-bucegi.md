@@ -57,7 +57,7 @@ La **Studio Dandelion** te ajutăm cu drag să-ți organizezi activitățile: î
 
 ## Cazarea ta la bază de munte
 
-După o zi de aventură, întoarce-te la o garsonieră caldă, cu **vedere la munte**, bucătărie utilată și acces la zona wellness a complexului — piscină interioară, saună și jacuzzi, perfecte pentru a-ți reface forțele.
+După o zi de aventură, întoarce-te la o garsonieră caldă, cu **vedere la munte**, bucătărie utilată și acces la zona wellness a complexului — piscină interioară, saună și cadă cu hidromasaj, perfecte pentru a-ți reface forțele.
 
 Prețul pornește de la **350 lei pe noapte**, rezervare **directă, fără comision**.
 

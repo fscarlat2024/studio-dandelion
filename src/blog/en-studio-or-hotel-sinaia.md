@@ -42,7 +42,7 @@ When you look for accommodation in Sinaia, there are two broad options: a classi
 
 ## The best of both
 
-There is a middle option: a studio in a building with hotel facilities. [Studio Dandelion](/en/) is a bright studio with a mountain view, a fully equipped kitchen and a modern bathroom, in the Green Future Sinaia complex, which has the indoor pool, saunas, jacuzzi and gym of Attitude Wellness (paid separately), plus a bistro in the building.
+There is a middle option: a studio in a building with hotel facilities. [Studio Dandelion](/en/) is a bright studio with a mountain view, a fully equipped kitchen and a modern bathroom, in the Green Future Sinaia complex, which has the indoor pool, saunas, hydromassage tub and gym of Attitude Wellness (paid separately), plus a bistro in the building.
 
 You get your own studio, with privacy and a kitchen, and a pool and sauna two floors away. And if you have a question, you talk to the host directly on WhatsApp, not to a call centre.
 

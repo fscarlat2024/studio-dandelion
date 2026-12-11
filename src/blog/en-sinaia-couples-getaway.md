@@ -37,7 +37,7 @@ Take the cable car to **Cota 1400** and then to **Cota 2000**. In summer there a
 
 ## Evening: warm water and quiet
 
-Studio Dandelion is in the Green Future Sinaia complex, where Attitude Wellness has an indoor pool, saunas and a jacuzzi. After a day in the mountains, an hour there is the best way to finish. Access is paid separately; details in our [article about the pool and spa](/en/blog/accommodation-sinaia-pool-spa/).
+Studio Dandelion is in the Green Future Sinaia complex, where Attitude Wellness has an indoor pool, saunas and a hydromassage tub. After a day in the mountains, an hour there is the best way to finish. Access is paid separately; details in our [article about the pool and spa](/en/blog/accommodation-sinaia-pool-spa/).
 
 Then go back up to the studio, with the dark mountains at the window.
 

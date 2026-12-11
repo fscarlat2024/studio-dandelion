@@ -42,7 +42,7 @@ When it rains, nothing rushes you. A long [brunch](/en/blog/where-to-eat-sinaia/
 Rain outside, warm water inside. At **Studio Dandelion** you have access (at an extra charge) to the complex's wellness area, right in the building:
 
 - the heated **indoor pool**, with a mountain view;
-- a **sauna** and a **jacuzzi**;
+- a **sauna** and a **hydromassage tub**;
 - a **gym**, if you want to move.
 
 You don't step out into the rain: everything is a few steps from your room. More in the [warm pool after skiing](/en/blog/apres-ski-pool-spa/) guide.

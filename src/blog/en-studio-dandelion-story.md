@@ -38,7 +38,7 @@ Studio Dandelion was born from that feeling. We imagined it as a place where you
 - Smart TV and fast Wi-Fi;
 - linen and towels included.
 
-In the building there are the indoor pool, saunas, jacuzzi and gym of Attitude Wellness (paid separately), plus a bistro.
+In the building there are the indoor pool, saunas, hydromassage tub and gym of Attitude Wellness (paid separately), plus a bistro.
 
 ## What guests say
 

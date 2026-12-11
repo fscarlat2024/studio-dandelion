@@ -5,13 +5,13 @@ permalink: /en/blog/accommodation-sinaia-pool-spa/
 urlRo: /blog/cazare-sinaia-piscina-spa/
 urlEn: /en/blog/accommodation-sinaia-pool-spa/
 title: "Accommodation in Sinaia with pool and spa — 2026 guide"
-description: "Looking for accommodation in Sinaia with an indoor pool, sauna and jacuzzi? Studio Dandelion, in the Green Future Sinaia complex, has spa access and a view."
+description: "Looking for accommodation in Sinaia with an indoor pool, sauna and hydromassage tub? Studio Dandelion, in the Green Future Sinaia complex, has spa access and a view."
 date: 2026-11-10
 eyebrow: "Stay"
-excerpt: "Heated indoor pool, Finnish sauna and a jacuzzi with mountain views — everything a spa stay in Sinaia should be, in one place."
+excerpt: "Heated indoor pool, Finnish sauna and a hydromassage tub with mountain views — everything a spa stay in Sinaia should be, in one place."
 ogImage: /assets/img/complex/pool.jpg
 imageAlt: "Indoor pool with a glass roof and mountain view in Sinaia"
-keywords: "accommodation sinaia with pool, sinaia spa hotel, sinaia indoor pool, sinaia jacuzzi, sinaia sauna stay"
+keywords: "accommodation sinaia with pool, sinaia spa hotel, sinaia indoor pool, sinaia hydromassage tub, sinaia sauna stay"
 ---
 
 A mountain holiday means hiking, fresh air and sweeping views — but the best memories often happen in the evening, when you come back tired and just want to unwind. That's why more and more guests look for **accommodation in Sinaia with a pool and spa**: a place where, after a day on the mountain, you can slip into a warm pool or the heat of a sauna without ever leaving the building.
@@ -24,7 +24,7 @@ The Green Future Sinaia complex has a relaxation zone designed for every season:
 
 - a **heated indoor pool** with a glass roof and mountain view — you can swim even when it's snowing outside;
 - a **Finnish sauna**, ideal after a cold day of skiing or a long hike;
-- a **jacuzzi**, for those evenings when you just want to sit in warm water and look at the Bucegi peaks;
+- a **hydromassage tub**, for those evenings when you just want to sit in warm water and look at the Bucegi peaks;
 - a **fitness room**, if you want to keep your routine while on holiday.
 
 Access to the wellness area is available for an extra fee, directly at the complex — we'll share all the details when you book.
