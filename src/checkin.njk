@@ -5,6 +5,7 @@ pagination:
   alias: lang
 permalink: "{{ '/checkin/index.html' if lang == 'ro' else '/en/checkin/index.html' }}"
 layout: base.njk
+noindex: true
 eleventyExcludeFromCollections: true
 eleventyComputed:
   title: "{{ 'Check-in online' if lang == 'ro' else 'Online check-in' }} - {{ site.name }}"
