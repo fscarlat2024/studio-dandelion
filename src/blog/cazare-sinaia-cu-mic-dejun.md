@@ -20,8 +20,7 @@ Când vii la munte pentru câteva zile, nu vrei să te gândești în fiecare di
 | Opțiune | Preț |
 |---|---|
 | **Mic dejun** | 55 lei de persoană / noapte |
-| **Cină** | 65 lei de persoană / noapte |
-| **Demipensiune** (mic dejun + cină, bifate împreună) | 120 lei de persoană / noapte |
+| **Demipensiune** (mic dejun + cină) | 120 lei de persoană / noapte |
 
 Prețul se înmulțește cu numărul de oaspeți și cu numărul de nopți. **Copiii sub 2 ani nu plătesc** masa; de la 2 ani în sus, prețul e același ca la adulți.
 
@@ -31,7 +30,7 @@ Un exemplu: 2 adulți, 3 nopți, cu mic dejun = 55 × 2 × 3 = **330 lei**, adă
 
 1. Intri pe [pagina de rezervare](/rezervare/) și alegi sosirea și plecarea în calendar.
 2. Setezi numărul de adulți și de copii.
-3. La **Opțional** bifezi **Mic dejun**, **Cină** sau pe amândouă. Mic dejun + cină înseamnă demipensiune.
+3. La **Opțional** bifezi **Mic dejun** sau **Demipensiune**. Poți alege doar una dintre ele, pentru că demipensiunea include deja micul dejun.
 4. Totalul apare imediat, sub calendar, cu masa pe un rând separat.
 
 Rezervi direct la noi, **fără comisionul platformelor**. Ora și detaliile meselor ți le confirmăm după rezervare.
