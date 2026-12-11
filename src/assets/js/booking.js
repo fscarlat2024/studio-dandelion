@@ -255,7 +255,9 @@
     return h("div", { class: "bk-extras" }, h("small", { class: "bk-step-sub" }, T.extrasTitle),
       ...fees.map((x, i) => h("label", null,
         h("input", { type: "checkbox", checked: state.extras.includes(i), on: { change: (ev) => {
-          const keep = x.per === "person_night" ? state.extras.filter((k) => fees[k]?.per !== "person_night") : state.extras;
+          // mic dejun si cina se pot lua impreuna; un pachet (demipensiune) le exclude pe celelalte mese
+          const meal = (y) => y?.per === "person_night", pkg = (y) => meal(y) && /pensiune|all.?inclusive/i.test(y.name);
+          const keep = !meal(x) ? state.extras : pkg(x) ? state.extras.filter((k) => !meal(fees[k])) : state.extras.filter((k) => !pkg(fees[k]));
           state.extras = ev.target.checked ? [...keep, i] : state.extras.filter((k) => k !== i);
           if (state.checkout) loadQuote(); else renderSide();
         } } }),

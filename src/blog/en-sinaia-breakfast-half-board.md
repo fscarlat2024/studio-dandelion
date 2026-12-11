@@ -21,7 +21,8 @@ On a mountain break you don't want to work out every morning where to eat. That'
 | Option | Price |
 |---|---|
 | **Breakfast** | 55 lei per person / night |
-| **Half board** (breakfast + dinner) | 120 lei per person / night |
+| **Dinner** | 65 lei per person / night |
+| **Half board** (breakfast + dinner, ticked together) | 120 lei per person / night |
 
 The price is multiplied by the number of guests and nights. **Children under 2 eat free**; from age 2 the price is the same as for adults.
 
@@ -31,7 +32,7 @@ For example: 2 adults, 3 nights, with breakfast = 55 × 2 × 3 = **330 lei**, ad
 
 1. Open the [booking page](/en/booking/) and pick your check-in and check-out dates.
 2. Set the number of adults and children.
-3. Under **Optional**, tick **Breakfast** or **Half board**. You can choose only one, since half board already includes breakfast.
+3. Under **Optional**, tick **Breakfast**, **Dinner** or both. Breakfast plus dinner is half board.
 4. The total updates instantly under the calendar, with meals on a separate line.
 
 You book directly with us, **with no platform commission**. We confirm meal times and details after booking.
