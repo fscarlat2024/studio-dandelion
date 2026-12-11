@@ -3,14 +3,14 @@ layout: article.njk
 lang: ro
 urlRo: /blog/cazare-sinaia-cu-mic-dejun/
 urlEn: /en/blog/accommodation-sinaia-breakfast-half-board/
-title: "Cazare în Sinaia cu mic dejun sau demipensiune — Studio Dandelion"
+title: "Cazare în Sinaia cu mic dejun — Studio Dandelion"
 description: "Cazare în Sinaia cu mic dejun (55 lei) sau demipensiune (120 lei) de persoană pe noapte, bifate direct la rezervare. Studio Dandelion, cu piscină și spa în complex."
 date: 2026-12-10
 eyebrow: "Cazare"
 excerpt: "La Studio Dandelion poți rezerva cazarea împreună cu micul dejun sau cu demipensiunea: bifezi opțiunea în calendar și vezi totalul pe loc."
 ogImage: /assets/img/complex/pool.jpg
 imageAlt: "Complexul Green Future Sinaia, cu piscină interioară și vedere la munte"
-keywords: "cazare sinaia cu mic dejun, cazare sinaia demipensiune, cazare sinaia mic dejun inclus, pensiune sinaia demipensiune, apartament sinaia cu mic dejun"
+keywords: "cazare sinaia cu mic dejun, cazare sinaia mic dejun inclus, apartament sinaia cu mic dejun, garsoniera sinaia mic dejun"
 ---
 
 Când vii la munte pentru câteva zile, nu vrei să te gândești în fiecare dimineață unde mănânci. De aceea, la **Studio Dandelion** poți rezerva de acum cazarea **cu mic dejun** sau **cu demipensiune**, direct din calendarul de pe site.
@@ -38,7 +38,7 @@ Rezervi direct la noi, **fără comisionul platformelor**. Ora și detaliile mes
 ## Mic dejun sau demipensiune?
 
 - **Mic dejun** e alegerea bună dacă ziua ta e plină: pârtie, drumeții, [Castelul Peleș](/blog/castelul-peles-vizitare/), iar seara vrei să încerci un restaurant din oraș. Pentru idei, vezi [unde mănânci în Sinaia](/blog/unde-mananci-in-sinaia/).
-- **Demipensiunea** e cea mai comodă când vii cu copiii sau iarna, după schi: te întorci obosit, intri la [piscină și saună](/blog/cazare-sinaia-piscina-spa/), iar cina e deja rezolvată.
+- **Demipensiunea** e cea mai comodă când vii cu copiii sau iarna, după schi: te întorci obosit, intri la [piscină și saună](/blog/cazare-sinaia-piscina-spa/), iar cina e deja rezolvată. Detalii în articolul despre [cazare în Sinaia cu demipensiune](/blog/cazare-sinaia-cu-demipensiune/).
 
 Dacă preferi să gătești singur, garsoniera are **bucătărie complet utilată**, cu espressor. Masa e o opțiune, nu o obligație.
 
