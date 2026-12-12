@@ -5,18 +5,18 @@ permalink: /en/blog/apres-ski-pool-spa/
 urlRo: /blog/dupa-schi-piscina-calda/
 urlEn: /en/blog/apres-ski-pool-spa/
 title: "After a day skiing, a warm pool is all you need"
-description: "After a day on Sinaia's slopes, the warm pool, sauna and hydromassage tub make all the difference. What the evening after skiing looks like at a stay with wellness in the complex."
+description: "After a day on Sinaia's slopes, the warm pools, saunas and ice shower make all the difference. What the evening after skiing looks like at a stay with wellness in the complex."
 date: 2026-12-09
 eyebrow: "Après-ski"
-excerpt: "Heavy legs, cheeks red from the cold, boots off at last — then the warm pool, sauna and hydromassage tub. The perfect evening after a day on the slopes."
+excerpt: "Heavy legs, cheeks red from the cold, boots off at last — then the warm pools, saunas and ice shower. The perfect evening after a day on the slopes."
 ogImage: /assets/img/complex/jacuzzi.jpg
-imageAlt: "A warm-water hydromassage tub in the complex's wellness area in Sinaia"
-keywords: "apres ski sinaia, sinaia accommodation with pool, indoor pool sinaia, spa after skiing, sinaia wellness accommodation, hidromasaj sinaia"
+imageAlt: "The small warm-water pool in the complex's wellness area in Sinaia"
+keywords: "apres ski sinaia, sinaia accommodation with pool, indoor pool sinaia, spa after skiing, sinaia wellness accommodation"
 faq:
   - q_ro: "Unde mă relaxez după schi în Sinaia?"
-    a_ro: "La Studio Dandelion ai acces, contra cost, la piscina interioară încălzită, saună și cadă cu hidromasaj, în aceeași clădire."
+    a_ro: "La Studio Dandelion ai acces, contra cost, la piscina interioară încălzită, saune și duș de gheață, în aceeași clădire."
     q_en: "Where can I relax after skiing in Sinaia?"
-    a_en: "At Studio Dandelion you have paid access to the wellness area in the same building: a heated indoor pool, sauna and hydromassage tub, with a mountain view."
+    a_en: "At Studio Dandelion you have paid access to the wellness area in the same building: a heated indoor pool, saunas and ice shower, with a mountain view."
   - q_ro: "E bine să intru în saună după schi?"
     a_ro: "Căldura ajută mușchii obosiți. Bea apă, stai 10–15 minute și fă pauze."
     q_en: "Is it good to use the sauna after skiing?"
@@ -44,9 +44,9 @@ After the water comes the **Finnish sauna**, where the dry heat reaches all the 
 - take breaks between rounds;
 - if you have heart or blood-pressure issues, ask your doctor first.
 
-## Finally, the hydromassage tub
+## Finally, the pool jets
 
-The warm bubbles massage exactly the spots that ache: calves, back, shoulders. It's the moment you recap who fell, which slope was the best and where you're going tomorrow.
+Press the button in the pool and two water jets start, massaging exactly the spots that ache: back, shoulders, calves. It's the moment you recap who fell, which slope was the best and where you're going tomorrow.
 
 ## Dinner, without going out in the cold
 
@@ -54,7 +54,7 @@ You head back up to the studio, still warm. You cook something simple in the ful
 
 ## Good to know
 
-- Access to the **pool, sauna and hydromassage tub** is at an extra charge, with a day pass or a subscription.
+- Access to the **pools, saunas and ice shower** is at an extra charge, with a day pass or a subscription.
 - Towels and robes can be rented.
 - For slopes, rentals and instructors, read our [skiing in Sinaia](/en/blog/skiing-in-sinaia/) guide.
 

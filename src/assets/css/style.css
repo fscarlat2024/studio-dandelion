@@ -634,3 +634,7 @@ footer { padding: 3rem 0 2.5rem; color: var(--muted); font-size: .9rem; border-t
 @media (min-width: 861px) { .bk-narrow { display: none !important; } }
 @media (min-width: 861px) and (min-height: 860px) { .bk-left { position: sticky; top: 24px; } }
 @media (max-width: 860px) { .bk-summary { display: none; } }
+
+/* poze WebP pe marimi (tools/webp.py + transformul din eleventy.config.js) */
+[data-bg] { background-image: var(--bg-sm); }
+@media (min-width: 900px) { [data-bg] { background-image: var(--bg); } }
