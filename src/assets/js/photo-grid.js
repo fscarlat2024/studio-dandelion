@@ -18,8 +18,19 @@
     for (const k of kids) if (k != null && k !== false) n.append(k);
     return n;
   };
+  // variantele WebP mai mici (marimile vin din data-img-sizes, puse la build)
+  let SIZES = {};
+  try { const w = document.querySelector("[data-img-sizes]"); if (w) SIZES = JSON.parse(decodeURIComponent(w.getAttribute("data-img-sizes"))); } catch {}
+  const srcset = (src) => {
+    const s = SIZES[src];
+    if (!s) return "";
+    return s.map((w, k) => `${src.replace(/\.(jpe?g|png)$/i, k === s.length - 1 ? ".webp" : `-${w}.webp`)} ${w}w`).join(", ");
+  };
+  const blurSrc = (src) => { const s = SIZES[src]; return s && s.length > 1 ? src.replace(/\.(jpe?g|png)$/i, `-${s[0]}.webp`) : src; };
   const img = (src, alt, eager) => {
     const i = el("img");
+    const set = srcset(src);
+    if (set) { i.srcset = set; i.sizes = "(max-width: 760px) 100vw, 50vw"; }
     i.src = src; i.alt = alt; i.decoding = "async";
     if (!eager) i.loading = "lazy";
     return i;
@@ -29,7 +40,7 @@
     let i = start;
     const pic = el("img", "pg-lb-img");
     const count = el("span", "pg-lb-count");
-    const show = () => { pic.src = photos[i]; pic.alt = `${name} ${i + 1}`; count.textContent = `${i + 1} / ${photos.length}`; };
+    const show = () => { const set = srcset(photos[i]); if (set) { pic.srcset = set; pic.sizes = "100vw"; } else pic.removeAttribute("srcset"); pic.src = photos[i]; pic.alt = `${name} ${i + 1}`; count.textContent = `${i + 1} / ${photos.length}`; };
     const go = (d) => { i = (i + d + photos.length) % photos.length; show(); };
     const btn = (cls, label, txt, fn) => { const b = el("button", cls, txt); b.type = "button"; b.setAttribute("aria-label", label); b.addEventListener("click", (e) => { e.stopPropagation(); fn(); }); return b; };
     const box = el("div", "pg-lb", el("div", "pg-lb-bar", count, btn("pg-lb-x", T.close, "×", () => close())),
@@ -57,7 +68,7 @@
     const tile = (k, cls, eager) => {
       const b = el("button", `pg-tile ${cls}`, img(photos[k], `${o.name} ${k + 1}`, eager));
       // poza intreaga (fara taiere), cu aceeasi poza estompata pe fundal ca sa umple spatiul
-      b.style.setProperty("--bg", `url("${photos[k]}")`);
+      b.style.setProperty("--bg", `url("${blurSrc(photos[k])}")`); // fundalul estompat: cea mai mica varianta WebP
       b.type = "button";
       b.setAttribute("aria-label", `${o.name}, ${k + 1} / ${photos.length}`);
       b.addEventListener("click", () => lightbox(photos, o.name, k));
