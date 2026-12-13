@@ -48,6 +48,8 @@ Ești aproape de centrul Sinaiei, de Castelul Peleș și de pârtiile de schi, i
 
 Prețul pornește de la **350 lei pe noapte** și variază în funcție de perioadă. Rezervarea se face **direct, fără comision** — vezi disponibilitatea în calendarul nostru și alege datele care ți se potrivesc.
 
+Vezi și pagina noastră dedicată: [apartament în Sinaia cu piscină](/apartament-sinaia-cu-piscina/).
+
 [Vezi disponibilitatea și rezervă →](/rezervare/)
 
 Dacă ai întrebări înainte de rezervare — despre accesul la piscină, despre check-in sau despre ce poți vizita în zonă — scrie-ne pe WhatsApp la **0742 083 362**. Te ajutăm cu drag să-ți planifici sejurul în Sinaia.

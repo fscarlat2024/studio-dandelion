@@ -1,0 +1,166 @@
+---
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "{{ '/apartament-sinaia-cu-piscina/index.html' if lang == 'ro' else '/en/sinaia-apartment-with-pool/index.html' }}"
+layout: base.njk
+ogImage: /assets/img/complex/pool.jpg
+eleventyComputed:
+  title: "{{ 'Apartament în Sinaia cu piscină interioară — Studio Dandelion' if lang == 'ro' else 'Apartment in Sinaia with indoor pool — Studio Dandelion' }}"
+  description: "{{ 'Apartament modern în Sinaia cu acces la piscină interioară încălzită, saună și spa, cu vedere la munte. Bucătărie proprie, 2+2 persoane, parcare gratuită. Rezervi direct, fără comision.' if lang == 'ro' else 'A modern apartment in Sinaia with access to a heated indoor pool, sauna and spa, with a mountain view. Own kitchen, sleeps 2+2, free parking. Book direct, no commission.' }}"
+  urlRo: "/apartament-sinaia-cu-piscina/"
+  urlEn: "/en/sinaia-apartment-with-pool/"
+faq:
+  - q_ro: "Apartamentul are piscină proprie?"
+    a_ro: "Piscina este a complexului, nu în apartament — dar oaspeții Studio Dandelion au acces la ea, la câțiva pași de cameră. Este o piscină interioară încălzită, cu acoperiș de sticlă și vedere la munte, deschisă tot anul. Accesul se face contra cost, direct la complex."
+    q_en: "Does the apartment have its own pool?"
+    a_en: "The pool belongs to the complex, not to the apartment itself — but Studio Dandelion guests have access to it, a few steps from the room. It is a heated indoor pool with a glass roof and a mountain view, open all year. Access is available for an extra fee, directly at the complex."
+  - q_ro: "Ce altceva include zona de wellness?"
+    a_ro: "Pe lângă piscina interioară încălzită, zona de wellness are o piscină pentru copii, saună finlandeză, duș de gheață și sală de fitness — toate cu vedere la munte."
+    q_en: "What else does the wellness area include?"
+    a_en: "Besides the heated indoor pool, the wellness area has a children's pool, a Finnish sauna, an ice shower and a fitness room — all with a mountain view."
+  - q_ro: "Piscina este deschisă iarna?"
+    a_ro: "Da. Fiind interioară și încălzită, poți înota chiar și când afară ninge. E ideală după o zi pe pârtiile din Sinaia."
+    q_en: "Is the pool open in winter?"
+    a_en: "Yes. Being indoors and heated, you can swim even when it is snowing outside. It is ideal after a day on the Sinaia slopes."
+  - q_ro: "Câte persoane încap în apartament?"
+    a_ro: "Studio Dandelion găzduiește confortabil 2+2 persoane: pat matrimonial și canapea extensibilă, cu bucătărie proprie și baie cu duș walk-in."
+    q_en: "How many people fit in the apartment?"
+    a_en: "Studio Dandelion comfortably sleeps 2+2: a double bed and a sofa bed, with its own kitchen and a walk-in shower bathroom."
+  - q_ro: "Cât costă și cum rezerv?"
+    a_ro: "Prețul pornește de la 350 lei pe noapte și variază în funcție de perioadă. Rezervi direct de la proprietar, fără comision — vezi zilele libere și prețul exact în calendarul de pe pagina de rezervare."
+    q_en: "How much does it cost and how do I book?"
+    a_en: "Prices start from 350 lei per night and vary by season. You book directly from the owner, with no commission — see the free dates and the exact price in the calendar on the booking page."
+---
+{% set isEn = lang == "en" %}
+{% set bookUrl = "/en/booking/" if isEn else "/rezervare/" %}
+{% set homeUrl = "/en/" if isEn else "/" %}
+{% set blogUrl = "/en/blog/" if isEn else "/blog/" %}
+{% set studioUrl = "/en/studio-apartment-sinaia/" if isEn else "/garsoniera-sinaia/" %}
+{% set stayUrl = "/en/accommodation-sinaia/" if isEn else "/cazare-sinaia/" %}
+
+<main class="page-hero page-hero-center art-head">
+  <div class="wrap">
+    <nav class="art-crumbs" aria-label="{{ 'Breadcrumb' if isEn else 'Navigare' }}">
+      <a href="{{ homeUrl }}">{{ "Home" if isEn else "Acasă" }}</a>
+      <span aria-hidden="true">/</span>
+      <span>{{ "Apartment with pool" if isEn else "Apartament cu piscină" }}</span>
+    </nav>
+    <span class="eyebrow">{{ "Apartment · indoor pool" if isEn else "Apartament · piscină interioară" }}</span>
+    <h1 style="text-align:center;margin:1rem auto;max-width:24ch">{{ "Apartment in Sinaia with an indoor pool" if isEn else "Apartament în Sinaia cu piscină interioară" }}</h1>
+    <p class="lead" style="margin:0 auto;text-align:center;max-width:56ch">{{ "A bright apartment with your own kitchen and a mountain view — plus a heated indoor pool, sauna and spa, steps from your door." if isEn else "Un apartament luminos, cu bucătărie proprie și vedere la munte — plus piscină interioară încălzită, saună și spa, la câțiva pași de ușă." }}</p>
+  </div>
+</main>
+
+<div class="wrap"><div class="art-hero-img"><img src="{{ ogImage }}" alt="{{ 'Piscină interioară încălzită cu vedere la munte, lângă apartamentul Studio Dandelion din Sinaia' if not isEn else 'Heated indoor pool with mountain view, next to Studio Dandelion apartment in Sinaia' }}" loading="eager" width="1200" height="750"></div></div>
+
+<article class="block art-block">
+  <div class="wrap">
+    <div class="article-body rich">
+    {% if isEn %}
+      <p>Searching for an <strong>apartment in Sinaia with an indoor pool</strong>? <strong>Studio Dandelion</strong> combines the two things that are hardest to find together: the comfort and privacy of your own apartment, and access to a real <strong>heated indoor pool and spa</strong> — just steps from your room.</p>
+
+      <h2>The pool and spa</h2>
+      <p>The complex has a wellness area built for every season: a <strong>heated indoor pool with a glass roof and a mountain view</strong> where you can swim even when it snows, a <strong>children's pool</strong>, a <strong>Finnish sauna</strong>, an ice shower and a <strong>fitness room</strong>. After a day on the slopes or the Bucegi trails, you slide into warm water without leaving the building. Access is for an extra fee, arranged directly at the complex. More in our guide to <a href="{{ blogUrl }}accommodation-sinaia-pool-spa/">accommodation in Sinaia with a pool and spa</a>.</p>
+
+      <h2>An apartment, not a hotel room</h2>
+      <p>Unlike a hotel room, Studio Dandelion gives you a <strong>fully equipped kitchen</strong> with an espresso machine, a <strong>walk-in bathroom</strong>, a <strong>balcony with a mountain view</strong>, fast Wi-Fi and a Smart TV — all to yourself. It sleeps <strong>2+2</strong>, so it works for a couple or a small family. See the full details on our <a href="{{ studioUrl }}">studio apartment in Sinaia</a> page.</p>
+
+      <h2>Where it is</h2>
+      <p>A few steps from the centre of Sinaia, close to <a href="{{ blogUrl }}peles-castle-visit/">Peleș Castle</a>, the cable car and the ski slopes, with free parking at the door. Browse more <a href="{{ stayUrl }}">accommodation options in Sinaia</a> or plan your days with our <a href="{{ blogUrl }}what-to-visit-in-sinaia/">guide to what to visit</a>.</p>
+
+      <h2>Book directly, no commission</h2>
+      <p>Prices start from <strong>350 lei per night</strong> and vary by season. See the free dates and your exact price in the live calendar.</p>
+      <p><a href="{{ bookUrl }}">See availability and book →</a></p>
+      <p>Questions about pool access or check-in? Message us on WhatsApp at <strong>0742 083 362</strong>.</p>
+    {% else %}
+      <p>Cauți un <strong>apartament în Sinaia cu piscină interioară</strong>? <strong>Studio Dandelion</strong> le îmbină pe cele mai greu de găsit împreună: confortul și intimitatea unui apartament propriu și accesul la o <strong>piscină interioară încălzită și spa</strong> — la câțiva pași de cameră.</p>
+
+      <h2>Piscina și spa</h2>
+      <p>Complexul are o zonă de wellness gândită pentru toate anotimpurile: o <strong>piscină interioară încălzită, cu acoperiș de sticlă și vedere la munte</strong>, în care poți înota chiar și când ninge, o <strong>piscină pentru copii</strong>, <strong>saună finlandeză</strong>, duș de gheață și <strong>sală de fitness</strong>. După o zi pe pârtie sau pe traseele Bucegilor, aluneci în apa caldă fără să ieși din clădire. Accesul se face contra cost, direct la complex. Detalii în ghidul despre <a href="{{ blogUrl }}cazare-sinaia-piscina-spa/">cazare în Sinaia cu piscină și spa</a>.</p>
+
+      <h2>Un apartament, nu o cameră de hotel</h2>
+      <p>Spre deosebire de o cameră de hotel, Studio Dandelion îți dă o <strong>bucătărie complet utilată</strong>, cu espressor, o <strong>baie cu duș walk-in</strong>, un <strong>balcon cu vedere la munte</strong>, Wi-Fi rapid și Smart TV — totul doar pentru tine. Găzduiește <strong>2+2 persoane</strong>, așa că e potrivit pentru un cuplu sau o familie mică. Vezi toate detaliile pe pagina <a href="{{ studioUrl }}">garsonieră în Sinaia</a>.</p>
+
+      <h2>Unde este</h2>
+      <p>La câțiva pași de centrul Sinaiei, aproape de <a href="{{ blogUrl }}castelul-peles-vizitare/">Castelul Peleș</a>, de telecabină și de pârtii, cu parcare gratuită la ușă. Vezi și alte opțiuni de <a href="{{ stayUrl }}">cazare în Sinaia</a> sau planifică-ți zilele cu <a href="{{ blogUrl }}ce-vizitezi-in-sinaia/">ghidul despre ce vizitezi</a>.</p>
+
+      <h2>Rezervi direct, fără comision</h2>
+      <p>Prețul pornește de la <strong>350 lei pe noapte</strong> și variază în funcție de perioadă. Vezi zilele libere și prețul exact în calendarul live.</p>
+      <p><a href="{{ bookUrl }}">Vezi disponibilitatea și rezervă →</a></p>
+      <p>Ai întrebări despre accesul la piscină sau despre check-in? Scrie-ne pe WhatsApp la <strong>0742 083 362</strong>.</p>
+    {% endif %}
+
+      {% if faq and faq.length %}
+      <section class="art-faq" id="intrebari">
+        <h2>{{ "Frequently asked questions" if isEn else "Întrebări frecvente" }}</h2>
+        {% for q in faq %}
+        <details>
+          <summary>{% if isEn %}{{ q.q_en }}{% else %}{{ q.q_ro }}{% endif %}</summary>
+          <p>{% if isEn %}{{ q.a_en }}{% else %}{{ q.a_ro }}{% endif %}</p>
+        </details>
+        {% endfor %}
+      </section>
+      {% endif %}
+    </div>
+  </div>
+</article>
+
+<section class="block" id="rezervare-cta" style="padding-top:0">
+  <div class="wrap">
+    <div class="band">
+      {% if isEn %}
+      <span class="pill">Direct booking · no commission</span>
+      <h2>Your apartment with a pool in Sinaia</h2>
+      <p>Own kitchen, mountain view — and a heated indoor pool, sauna and spa steps away.</p>
+      <div class="cta-row">
+        <a href="{{ bookUrl }}" class="btn btn-ochre btn-lg">Check availability</a>
+        <a href="https://wa.me/40742083362" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Message on WhatsApp</a>
+      </div>
+      {% else %}
+      <span class="pill">Rezervare directă · fără comision</span>
+      <h2>Apartamentul tău cu piscină în Sinaia</h2>
+      <p>Bucătărie proprie, vedere la munte — și piscină interioară încălzită, saună și spa la câțiva pași.</p>
+      <div class="cta-row">
+        <a href="{{ bookUrl }}" class="btn btn-ochre btn-lg">Vezi disponibilitatea</a>
+        <a href="https://wa.me/40742083362" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Scrie pe WhatsApp</a>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Apartment",
+      "name": "Studio Dandelion",
+      "description": {{ description | dump | safe }},
+      "url": "{{ site.url }}{{ page.url }}",
+      "image": "{{ site.url }}{{ ogImage }}",
+      "numberOfRooms": 1,
+      "occupancy": { "@type": "QuantitativeValue", "maxValue": 4 },
+      "address": { "@type": "PostalAddress", "streetAddress": "{{ site.address }}", "addressLocality": "Sinaia", "addressCountry": "RO" },
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Indoor swimming pool", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Heated pool", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Sauna", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Fitness centre", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Kitchen", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Balcony with mountain view", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Free parking", "value": true }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": {{ ("Home" if isEn else "Acasă") | dump | safe }}, "item": "{{ site.url }}{{ homeUrl }}" },
+        { "@type": "ListItem", "position": 2, "name": {{ ("Apartment in Sinaia with indoor pool" if isEn else "Apartament în Sinaia cu piscină") | dump | safe }}, "item": "{{ site.url }}{{ page.url }}" }
+      ]
+    }
+  ]
+}
+</script>
