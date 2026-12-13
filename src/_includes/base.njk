@@ -127,12 +127,21 @@
   </div>
   {% endif %}
 
+  <div class="gf-announce" id="gfAnnounce" role="dialog" aria-label="{{ 'Noutate' if lang == 'ro' else 'News' }}" hidden>
+    <button type="button" class="gf-announce-x" id="gfAnnounceClose" aria-label="{{ 'Închide' if lang == 'ro' else 'Close' }}">&times;</button>
+    <span class="gf-announce-eyebrow">{{ "Noutate" if lang == "ro" else "News" }}</span>
+    <p class="gf-announce-text">{{ "De acum ne găsiți și pe" if lang == "ro" else "You can now also find us on" }} <strong>greenfuturesinaia.com</strong></p>
+    <p class="gf-announce-sub">{{ "Toate apartamentele din complexul Green Future Sinaia, într-un singur loc." if lang == "ro" else "All the apartments in the Green Future Sinaia complex, in one place." }}</p>
+    <a class="btn btn-ochre gf-announce-btn" href="https://greenfuturesinaia.com" target="_blank" rel="noopener nofollow">{{ "Vezi apartamentele" if lang == "ro" else "See the apartments" }}</a>
+  </div>
+
   <script src="/assets/js/theme.js" defer></script>
   <script src="/assets/js/slideshow.js" defer></script>
   <script src="/assets/js/photo-grid.js" defer></script>
   <script src="/assets/js/reveal.js" defer></script>
   <script src="/assets/js/nav.js" defer></script>
   {% if site.gaId %}<script src="/assets/js/cookies.js" defer></script>{% endif %}
+  <script src="/assets/js/announce.js" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8ec47184f53944ba93b9fcbb17691325"}'></script>
 </body>
 </html>
