@@ -110,7 +110,7 @@
           <small style="display:block;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:.5rem">{{ site.address }}</small>
         </div>
         <nav style="display:flex;gap:1.3rem;flex-wrap:wrap">
-          <a href="{{ home }}#galerie">{{ t.nav_gallery }}</a><a href="{{ home }}#facilitati">{{ t.nav_facilities }}</a><a href="{{ home }}#sinaia">{{ t.nav_sinaia }}</a><a href="{{ home }}#rezervare">{{ t.nav_book }}</a>
+          <a href="{{ '/cazare-sinaia/' if lang == 'ro' else '/en/accommodation-sinaia/' }}">{{ "Cazare Sinaia" if lang == "ro" else "Accommodation in Sinaia" }}</a><a href="{{ '/garsoniera-sinaia/' if lang == 'ro' else '/en/studio-apartment-sinaia/' }}">{{ "Garsonieră Sinaia" if lang == "ro" else "Studio apartment" }}</a><a href="{{ home }}#facilitati">{{ t.nav_facilities }}</a><a href="{{ home }}#sinaia">{{ t.nav_sinaia }}</a><a href="{{ home }}#rezervare">{{ t.nav_book }}</a>
         </nav>
       </div>
       <p style="margin-top:1.2rem;font-size:.75rem;letter-spacing:.04em;color:var(--muted)">{{ "Website realizat de" if lang == "ro" else "Website by" }} <a href="https://netcomm.ro" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Net Communications Systems</a></p>

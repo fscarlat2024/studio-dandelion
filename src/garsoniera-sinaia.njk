@@ -1,0 +1,187 @@
+---
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "{{ '/garsoniera-sinaia/index.html' if lang == 'ro' else '/en/studio-apartment-sinaia/index.html' }}"
+layout: base.njk
+ogImage: /assets/img/apartments/studio-dandelion/living-full.jpg
+eleventyComputed:
+  title: "{{ 'Garsonieră în Sinaia în regim hotelier — Studio Dandelion' if lang == 'ro' else 'Studio apartment in Sinaia — Studio Dandelion' }}"
+  description: "{{ 'Garsonieră modernă în Sinaia în regim hotelier: bucătărie proprie, baie walk-in, balcon cu vedere la munte și acces la piscină și spa. 2+2 persoane, self check-in, parcare gratuită. Rezervi direct, fără comision.' if lang == 'ro' else 'A modern studio apartment in Sinaia: own kitchen, walk-in bathroom, balcony with mountain view and access to an indoor pool and spa. Sleeps 2+2, self check-in, free parking. Book direct, no commission.' }}"
+  urlRo: "/garsoniera-sinaia/"
+  urlEn: "/en/studio-apartment-sinaia/"
+faq:
+  - q_ro: "Ce înseamnă garsonieră în regim hotelier?"
+    a_ro: "Închiriezi garsoniera pe nopți, ca la hotel, dar ai spațiul și intimitatea unui apartament propriu: bucătărie utilată, baie proprie, balcon și living separat. Plătești pe noapte, cu check-in și check-out ca la hotel, dar fără să împarți spațiul cu nimeni."
+    q_en: "What does a studio apartment in Sinaia include?"
+    a_en: "You rent the studio per night, like a hotel, but you get the space and privacy of your own apartment: a fully equipped kitchen, private bathroom, balcony and a combined living area. You pay per night, with hotel-style check-in and check-out, without sharing the space with anyone."
+  - q_ro: "Câte persoane încap în garsonieră?"
+    a_ro: "Studio Dandelion găzduiește confortabil 2+2 persoane: un pat matrimonial și o canapea extensibilă. E potrivită pentru un cuplu, o escapadă în doi sau o familie mică."
+    q_en: "How many people fit in the studio?"
+    a_en: "Studio Dandelion comfortably sleeps 2+2: a double bed and a sofa bed. It is ideal for a couple, a romantic getaway or a small family."
+  - q_ro: "Are bucătărie proprie?"
+    a_ro: "Da. Garsoniera are o bucătărie complet utilată, cu espressor, așa că îți poți pregăti micul dejun sau o cină fără să depinzi de programul unui restaurant — un avantaj real față de o cameră de hotel."
+    q_en: "Does it have its own kitchen?"
+    a_en: "Yes. The studio has a fully equipped kitchen with an espresso machine, so you can make breakfast or dinner without depending on a restaurant's schedule — a real advantage over a hotel room."
+  - q_ro: "Am acces la piscină și spa?"
+    a_ro: "Da. Oaspeții au acces la zona de wellness a complexului — piscină interioară încălzită, saună și sală de fitness, cu vedere la munte. Accesul se face contra cost, direct la complex; îți dăm toate detaliile la rezervare."
+    q_en: "Do I have access to a pool and spa?"
+    a_en: "Yes. Guests have access to the complex wellness area — a heated indoor pool, sauna and fitness room, with a mountain view. Access is available for an extra fee, directly at the complex; we share all the details when you book."
+  - q_ro: "Cum rezerv și cât costă?"
+    a_ro: "Rezervi direct de la noi, fără comision de intermediar. Prețul pornește de la 350 lei pe noapte și variază în funcție de perioadă. Vezi zilele libere și prețul exact în calendarul de pe pagina de rezervare."
+    q_en: "How do I book and how much is it?"
+    a_en: "You book directly with us, with no agency commission. Prices start from 350 lei per night and vary by season. See the free dates and the exact price in the calendar on the booking page."
+---
+{% set isEn = lang == "en" %}
+{% set bookUrl = "/en/booking/" if isEn else "/rezervare/" %}
+{% set homeUrl = "/en/" if isEn else "/" %}
+{% set blogUrl = "/en/blog/" if isEn else "/blog/" %}
+
+<main class="page-hero page-hero-center art-head">
+  <div class="wrap">
+    <nav class="art-crumbs" aria-label="{{ 'Breadcrumb' if isEn else 'Navigare' }}">
+      <a href="{{ homeUrl }}">{{ "Home" if isEn else "Acasă" }}</a>
+      <span aria-hidden="true">/</span>
+      <span>{{ "Studio apartment in Sinaia" if isEn else "Garsonieră în Sinaia" }}</span>
+    </nav>
+    <span class="eyebrow">{{ "Studio apartment · Sinaia" if isEn else "Garsonieră · regim hotelier" }}</span>
+    <h1 style="text-align:center;margin:1rem auto;max-width:24ch">{{ "A studio apartment in Sinaia that feels like your own" if isEn else "Garsonieră în Sinaia, în regim hotelier" }}</h1>
+    <p class="lead" style="margin:0 auto;text-align:center;max-width:56ch">{{ "Your own kitchen, a walk-in bathroom and a mountain-view balcony — with a hotel-style check-in and access to an indoor pool and spa." if isEn else "Bucătăria ta, baie walk-in și balcon cu vedere la munte — cu check-in simplu, ca la hotel, și acces la piscină și spa." }}</p>
+  </div>
+</main>
+
+<div class="wrap"><div class="art-hero-img"><img src="{{ ogImage }}" alt="{{ 'Living-ul garsonierei Studio Dandelion din Sinaia' if not isEn else 'The living area of Studio Dandelion apartment in Sinaia' }}" loading="eager" width="1200" height="750"></div></div>
+
+<article class="block art-block">
+  <div class="wrap">
+    <div class="article-body rich">
+    {% if isEn %}
+      <p>If you are looking for a <strong>studio apartment in Sinaia</strong> rather than a standard hotel room, <strong>Studio Dandelion</strong> is exactly that: a bright, modern studio you rent per night, with the comfort and privacy of your own place and none of the feel of a crowded hotel corridor.</p>
+
+      <h2>Why choose an apartment over a hotel in Sinaia</h2>
+      <p>A hotel room gives you a bed and a bathroom. An apartment gives you a home for a few days. In Studio Dandelion you have your own fully equipped <strong>kitchen with an espresso machine</strong>, so breakfast happens on your schedule, not the restaurant's — and after a day in the Bucegi mountains you can cook a quiet dinner instead of going out. You get a <strong>walk-in bathroom</strong>, a <strong>balcony with a mountain view</strong>, fast Wi-Fi and a Smart TV, all to yourself.</p>
+      <p>It is the right choice for a couple on a romantic getaway, for a small family, or for anyone who simply wants space to breathe. If you are still deciding, our guide on <a href="{{ blogUrl }}studio-or-hotel-sinaia/">studio vs hotel in Sinaia</a> walks through the trade-offs honestly.</p>
+
+      <h2>What the studio offers</h2>
+      <ul>
+        <li>Double bed and a sofa bed — comfortably <strong>sleeps 2+2</strong>;</li>
+        <li>Fully equipped <strong>kitchen</strong> with an espresso machine;</li>
+        <li>Modern bathroom with a <strong>walk-in shower</strong>;</li>
+        <li><strong>Balcony with a mountain view</strong>;</li>
+        <li>Fast Wi-Fi, Smart TV and <strong>free parking</strong>;</li>
+        <li>Access to the complex <strong>indoor pool, sauna and fitness</strong> area (extra fee).</li>
+      </ul>
+
+      <h2>Access to pool and spa</h2>
+      <p>Few apartments in Sinaia come with wellness on site. Guests of Studio Dandelion can use the complex's <strong>heated indoor pool, sauna and fitness room</strong>, all with a mountain view — the perfect end to a day on the slopes or the trails. Read more in our guide to <a href="{{ blogUrl }}accommodation-sinaia-pool-spa/">accommodation in Sinaia with a pool and spa</a>.</p>
+
+      <h2>A great base for exploring Sinaia</h2>
+      <p>The studio sits a few steps from the centre of the resort, close to <strong>Peleș Castle</strong>, the cable car and the ski slopes, with free parking at the door. See our guide on <a href="{{ blogUrl }}what-to-visit-in-sinaia/">what to visit in Sinaia</a> to plan your days, or take a quick <a href="{{ '/en/video-tour/' if isEn else '/tur-video/' }}">video tour</a> of the studio first.</p>
+
+      <h2>How to book</h2>
+      <p>You book <strong>directly with us, with no agency commission</strong>. Prices start from <strong>350 lei per night</strong> and vary by season. Check the free dates and your exact price in the live calendar.</p>
+      <p><a href="{{ bookUrl }}">See availability and book →</a></p>
+      <p>Questions before you book? Message us on WhatsApp at <strong>0742 083 362</strong> — we are happy to help you plan your stay in Sinaia.</p>
+    {% else %}
+      <p>Dacă vrei o <strong>garsonieră în Sinaia</strong>, nu o cameră de hotel oarecare, <strong>Studio Dandelion</strong> este exact asta: o garsonieră modernă și luminoasă, pe care o închiriezi pe nopți, cu tot confortul și intimitatea unui spațiu numai al tău — fără atmosfera de coridor aglomerat de hotel.</p>
+
+      <h2>De ce un apartament, nu un hotel, în Sinaia</h2>
+      <p>O cameră de hotel îți dă un pat și o baie. Un apartament îți dă o casă pentru câteva zile. În Studio Dandelion ai <strong>bucătărie proprie, complet utilată, cu espressor</strong>, așa că micul dejun e când vrei tu, nu după programul restaurantului — iar după o zi în Bucegi poți găti în liniște în loc să ieși în oraș. Ai o <strong>baie cu duș walk-in</strong>, un <strong>balcon cu vedere la munte</strong>, Wi-Fi rapid și Smart TV, totul doar pentru tine.</p>
+      <p>E alegerea potrivită pentru un cuplu, pentru o escapadă în doi, pentru o familie mică sau pur și simplu pentru cine vrea spațiu. Dacă încă te decizi, ghidul nostru despre <a href="{{ blogUrl }}garsoniera-sau-hotel-sinaia/">garsonieră sau hotel în Sinaia</a> compară cinstit avantajele.</p>
+
+      <h2>Ce îți oferă garsoniera</h2>
+      <ul>
+        <li>Pat matrimonial și canapea extensibilă — <strong>2+2 persoane</strong>;</li>
+        <li><strong>Bucătărie</strong> complet utilată, cu espressor;</li>
+        <li>Baie modernă cu <strong>duș walk-in</strong>;</li>
+        <li><strong>Balcon cu vedere la munte</strong>;</li>
+        <li>Wi-Fi rapid, Smart TV și <strong>parcare gratuită</strong>;</li>
+        <li>Acces la zona de <strong>piscină interioară, saună și fitness</strong> a complexului (contra cost).</li>
+      </ul>
+
+      <h2>Acces la piscină și spa</h2>
+      <p>Puține apartamente din Sinaia vin cu wellness la fața locului. Oaspeții de la Studio Dandelion pot folosi <strong>piscina interioară încălzită, sauna și sala de fitness</strong> din complex, toate cu vedere la munte — finalul perfect după o zi pe pârtie sau pe trasee. Detalii în ghidul despre <a href="{{ blogUrl }}cazare-sinaia-piscina-spa/">cazare în Sinaia cu piscină și spa</a>.</p>
+
+      <h2>Un punct de plecare bun pentru Sinaia</h2>
+      <p>Garsoniera e la câțiva pași de centrul stațiunii, aproape de <strong>Castelul Peleș</strong>, de telecabină și de pârtii, cu parcare gratuită la ușă. Vezi ghidul despre <a href="{{ blogUrl }}ce-vizitezi-in-sinaia/">ce vizitezi în Sinaia</a> ca să-ți planifici zilele, sau fă întâi un scurt <a href="{{ '/en/video-tour/' if isEn else '/tur-video/' }}">tur video</a> al garsonierei.</p>
+
+      <h2>Cum rezervi</h2>
+      <p>Rezervi <strong>direct de la noi, fără comision de intermediar</strong>. Prețul pornește de la <strong>350 lei pe noapte</strong> și variază în funcție de perioadă. Vezi zilele libere și prețul exact în calendarul live.</p>
+      <p><a href="{{ bookUrl }}">Vezi disponibilitatea și rezervă →</a></p>
+      <p>Ai întrebări înainte de rezervare? Scrie-ne pe WhatsApp la <strong>0742 083 362</strong> — te ajutăm cu drag să-ți planifici sejurul în Sinaia.</p>
+    {% endif %}
+
+      {% if faq and faq.length %}
+      <section class="art-faq" id="intrebari">
+        <h2>{{ "Frequently asked questions" if isEn else "Întrebări frecvente" }}</h2>
+        {% for q in faq %}
+        <details>
+          <summary>{% if isEn %}{{ q.q_en }}{% else %}{{ q.q_ro }}{% endif %}</summary>
+          <p>{% if isEn %}{{ q.a_en }}{% else %}{{ q.a_ro }}{% endif %}</p>
+        </details>
+        {% endfor %}
+      </section>
+      {% endif %}
+    </div>
+  </div>
+</article>
+
+<section class="block" id="rezervare-cta" style="padding-top:0">
+  <div class="wrap">
+    <div class="band">
+      {% if isEn %}
+      <span class="pill">Direct booking · no commission</span>
+      <h2>Your studio in Sinaia awaits</h2>
+      <p>A bright apartment with a mountain view — own kitchen, and an indoor pool, saunas and fitness steps away.</p>
+      <div class="cta-row">
+        <a href="{{ bookUrl }}" class="btn btn-ochre btn-lg">Check availability</a>
+        <a href="https://wa.me/40742083362" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Message on WhatsApp</a>
+      </div>
+      {% else %}
+      <span class="pill">Rezervare directă · fără comision</span>
+      <h2>Garsoniera ta în Sinaia te așteaptă</h2>
+      <p>Un apartament luminos cu vedere la munte — bucătărie proprie, iar piscina interioară, saunele și fitness la câțiva pași.</p>
+      <div class="cta-row">
+        <a href="{{ bookUrl }}" class="btn btn-ochre btn-lg">Vezi disponibilitatea</a>
+        <a href="https://wa.me/40742083362" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Scrie pe WhatsApp</a>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Apartment",
+      "name": "Studio Dandelion",
+      "description": {{ description | dump | safe }},
+      "url": "{{ site.url }}{{ page.url }}",
+      "image": "{{ site.url }}{{ ogImage }}",
+      "numberOfRooms": 1,
+      "occupancy": { "@type": "QuantitativeValue", "maxValue": 4 },
+      "floorSize": { "@type": "QuantitativeValue", "unitCode": "MTK" },
+      "address": { "@type": "PostalAddress", "streetAddress": "{{ site.address }}", "addressLocality": "Sinaia", "addressCountry": "RO" },
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Kitchen", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Private bathroom", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Balcony with mountain view", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Indoor swimming pool", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Sauna", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Free parking", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": {{ ("Home" if isEn else "Acasă") | dump | safe }}, "item": "{{ site.url }}{{ homeUrl }}" },
+        { "@type": "ListItem", "position": 2, "name": {{ ("Studio apartment in Sinaia" if isEn else "Garsonieră în Sinaia") | dump | safe }}, "item": "{{ site.url }}{{ page.url }}" }
+      ]
+    }
+  ]
+}
+</script>

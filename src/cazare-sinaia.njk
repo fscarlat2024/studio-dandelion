@@ -1,0 +1,167 @@
+---
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "{{ '/cazare-sinaia/index.html' if lang == 'ro' else '/en/accommodation-sinaia/index.html' }}"
+layout: base.njk
+ogImage: /assets/img/apartments/studio-dandelion/mountain-view.jpg
+eleventyComputed:
+  title: "{{ 'Cazare în Sinaia — apartament cu vedere la munte și acces la piscină' if lang == 'ro' else 'Accommodation in Sinaia — apartment with mountain view and pool access' }}"
+  description: "{{ 'Cazare în Sinaia într-un apartament modern: vedere la munte, bucătărie proprie, acces la piscină interioară și spa, aproape de centru, Peleș și pârtii. Rezervi direct de la proprietar, fără comision.' if lang == 'ro' else 'Accommodation in Sinaia in a modern apartment: mountain view, own kitchen, access to an indoor pool and spa, close to the centre, Peles and the ski slopes. Book direct from the owner, no commission.' }}"
+  urlRo: "/cazare-sinaia/"
+  urlEn: "/en/accommodation-sinaia/"
+faq:
+  - q_ro: "Ce fel de cazare este Studio Dandelion?"
+    a_ro: "Este un apartament (garsonieră) modern în Sinaia, închiriat în regim hotelier — pe nopți. Ai spațiu propriu, bucătărie utilată și baie proprie, cu intimitatea unui apartament, nu a unei camere de hotel."
+    q_en: "What kind of accommodation is Studio Dandelion?"
+    a_en: "It is a modern studio apartment in Sinaia, rented per night. You get your own space, a fully equipped kitchen and a private bathroom — the privacy of an apartment rather than a hotel room."
+  - q_ro: "În ce zonă din Sinaia este cazarea?"
+    a_ro: "Apartamentul este la câțiva pași de centrul stațiunii, aproape de Castelul Peleș, de telecabină și de pârtiile de schi, cu parcare gratuită. Poți ajunge ușor cu trenul din București, apoi pe jos sau cu un taxi scurt."
+    q_en: "Where in Sinaia is the accommodation?"
+    a_en: "The apartment is a few steps from the resort centre, close to Peles Castle, the cable car and the ski slopes, with free parking. You can arrive easily by train from Bucharest, then on foot or a short taxi ride."
+  - q_ro: "Cazarea este potrivită iarna, pentru schi?"
+    a_ro: "Da. Ești aproape de pârtii și de telecabină, iar după o zi pe munte ai acces la piscina interioară încălzită și la saună. Vezi ghidul despre schi în Sinaia pentru detalii despre domeniul schiabil."
+    q_en: "Is it suitable in winter, for skiing?"
+    a_en: "Yes. You are close to the slopes and the cable car, and after a day on the mountain you have access to the heated indoor pool and sauna. See our guide to skiing in Sinaia for details on the ski area."
+  - q_ro: "Cât costă cazarea și cum rezerv?"
+    a_ro: "Prețul pornește de la 350 lei pe noapte și variază în funcție de perioadă. Rezervi direct de la proprietar, fără comision — vezi zilele libere și prețul exact în calendarul de pe pagina de rezervare."
+    q_en: "How much does it cost and how do I book?"
+    a_en: "Prices start from 350 lei per night and vary by season. You book directly from the owner, with no commission — see the free dates and the exact price in the calendar on the booking page."
+---
+{% set isEn = lang == "en" %}
+{% set bookUrl = "/en/booking/" if isEn else "/rezervare/" %}
+{% set homeUrl = "/en/" if isEn else "/" %}
+{% set blogUrl = "/en/blog/" if isEn else "/blog/" %}
+{% set studioUrl = "/en/studio-apartment-sinaia/" if isEn else "/garsoniera-sinaia/" %}
+
+<main class="page-hero page-hero-center art-head">
+  <div class="wrap">
+    <nav class="art-crumbs" aria-label="{{ 'Breadcrumb' if isEn else 'Navigare' }}">
+      <a href="{{ homeUrl }}">{{ "Home" if isEn else "Acasă" }}</a>
+      <span aria-hidden="true">/</span>
+      <span>{{ "Accommodation in Sinaia" if isEn else "Cazare în Sinaia" }}</span>
+    </nav>
+    <span class="eyebrow">{{ "Accommodation · Sinaia" if isEn else "Cazare · Sinaia" }}</span>
+    <h1 style="text-align:center;margin:1rem auto;max-width:24ch">{{ "Accommodation in Sinaia with a mountain view" if isEn else "Cazare în Sinaia, cu vedere la munte" }}</h1>
+    <p class="lead" style="margin:0 auto;text-align:center;max-width:56ch">{{ "A modern apartment in the heart of the resort — own kitchen, access to an indoor pool and spa, close to Peles, the cable car and the slopes." if isEn else "Un apartament modern în inima stațiunii — bucătărie proprie, acces la piscină și spa, aproape de Peleș, telecabină și pârtii." }}</p>
+  </div>
+</main>
+
+<div class="wrap"><div class="art-hero-img"><img src="{{ ogImage }}" alt="{{ 'Vedere la munte din apartamentul Studio Dandelion, Sinaia' if not isEn else 'Mountain view from Studio Dandelion apartment in Sinaia' }}" loading="eager" width="1200" height="750"></div></div>
+
+<article class="block art-block">
+  <div class="wrap">
+    <div class="article-body rich">
+    {% if isEn %}
+      <p>Looking for <strong>accommodation in Sinaia</strong>? <strong>Studio Dandelion</strong> is a bright, modern apartment in the heart of the resort, rented per night — a self-catering alternative to a hotel, with your own kitchen, a mountain-view balcony and access to an indoor pool and spa.</p>
+
+      <h2>A different kind of stay in Sinaia</h2>
+      <p>Most accommodation in Sinaia is either a large hotel or a room in a guesthouse. Studio Dandelion is neither: it is <strong>your own apartment</strong> for a few days, with the space and privacy that a hotel room cannot offer. You cook when you want, come and go on your own schedule, and relax in a space that feels like home. If a self-catering apartment is what you are after, see the full details on our <a href="{{ studioUrl }}">studio apartment in Sinaia</a> page.</p>
+
+      <h2>Who it suits</h2>
+      <ul>
+        <li><strong>Couples</strong> — a quiet, intimate getaway; see our guide to <a href="{{ blogUrl }}sinaia-couples-getaway/">a couples' getaway in Sinaia</a>;</li>
+        <li><strong>Small families</strong> — sleeps 2+2, with a kitchen for easy meals;</li>
+        <li><strong>Skiers</strong> — close to the slopes, with a warm pool to unwind in afterwards;</li>
+        <li><strong>Weekend travellers</strong> — arrive by train from Bucharest and walk to the centre.</li>
+      </ul>
+
+      <h2>Wellness on site</h2>
+      <p>Guests have access to the complex's <strong>heated indoor pool, sauna and fitness room</strong>, all with a mountain view (extra fee). It is what turns a simple stay into a small holiday — read more about <a href="{{ blogUrl }}accommodation-sinaia-pool-spa/">accommodation in Sinaia with a pool and spa</a>.</p>
+
+      <h2>Close to everything in Sinaia</h2>
+      <p>You are a few steps from the resort centre, with free parking at the door. Nearby: <a href="{{ blogUrl }}peles-castle-visit/">Peles Castle</a>, the <a href="{{ blogUrl }}sinaia-cable-car-gondola/">cable car and gondola</a>, and the ski slopes. Plan your trip with our guides on <a href="{{ blogUrl }}what-to-visit-in-sinaia/">what to visit in Sinaia</a>, <a href="{{ blogUrl }}skiing-in-sinaia/">skiing in Sinaia</a> and <a href="{{ blogUrl }}train-bucharest-sinaia/">the train from Bucharest</a>.</p>
+
+      <h2>Book directly, no commission</h2>
+      <p>Prices start from <strong>350 lei per night</strong> and vary by season. Booking is <strong>direct, with no agency commission</strong> — see the free dates and the exact price in the live calendar.</p>
+      <p><a href="{{ bookUrl }}">See availability and book →</a></p>
+      <p>Prefer to ask first? Message us on WhatsApp at <strong>0742 083 362</strong>.</p>
+    {% else %}
+      <p>Cauți <strong>cazare în Sinaia</strong>? <strong>Studio Dandelion</strong> este un apartament luminos și modern în inima stațiunii, închiriat pe nopți — o alternativă la hotel, cu bucătărie proprie, balcon cu vedere la munte și acces la piscină și spa.</p>
+
+      <h2>Un alt fel de cazare în Sinaia</h2>
+      <p>Cele mai multe cazări din Sinaia sunt fie hoteluri mari, fie camere de pensiune. Studio Dandelion nu e niciuna: e <strong>apartamentul tău</strong> pentru câteva zile, cu spațiul și intimitatea pe care o cameră de hotel nu le poate oferi. Gătești când vrei, intri și ieși după programul tău și te relaxezi într-un spațiu care se simte ca acasă. Dacă vrei exact un apartament în regim hotelier, vezi detaliile pe pagina <a href="{{ studioUrl }}">garsonieră în Sinaia</a>.</p>
+
+      <h2>Pentru cine este potrivită</h2>
+      <ul>
+        <li><strong>Cupluri</strong> — o escapadă liniștită, în doi; vezi ghidul despre <a href="{{ blogUrl }}cazare-sinaia-cupluri/">o escapadă în doi la Sinaia</a>;</li>
+        <li><strong>Familii mici</strong> — 2+2 persoane, cu bucătărie pentru mese ușoare;</li>
+        <li><strong>Schiori</strong> — aproape de pârtii, cu o piscină caldă pentru relaxare după;</li>
+        <li><strong>Călători de weekend</strong> — ajungi cu trenul din București și mergi pe jos până în centru.</li>
+      </ul>
+
+      <h2>Wellness la fața locului</h2>
+      <p>Oaspeții au acces la <strong>piscina interioară încălzită, saună și sală de fitness</strong> din complex, toate cu vedere la munte (contra cost). Asta transformă o simplă cazare într-o mică vacanță — citește mai mult despre <a href="{{ blogUrl }}cazare-sinaia-piscina-spa/">cazare în Sinaia cu piscină și spa</a>.</p>
+
+      <h2>Aproape de tot ce înseamnă Sinaia</h2>
+      <p>Ești la câțiva pași de centrul stațiunii, cu parcare gratuită la ușă. În apropiere: <a href="{{ blogUrl }}castelul-peles-vizitare/">Castelul Peleș</a>, <a href="{{ blogUrl }}telecabina-gondola-sinaia/">telecabina și gondola</a> și pârtiile de schi. Planifică-ți sejurul cu ghidurile despre <a href="{{ blogUrl }}ce-vizitezi-in-sinaia/">ce vizitezi în Sinaia</a>, <a href="{{ blogUrl }}schi-in-sinaia/">schi în Sinaia</a> și <a href="{{ blogUrl }}tren-bucuresti-sinaia/">trenul din București</a>.</p>
+
+      <h2>Rezervi direct, fără comision</h2>
+      <p>Prețul pornește de la <strong>350 lei pe noapte</strong> și variază în funcție de perioadă. Rezervarea se face <strong>direct, fără comision de intermediar</strong> — vezi zilele libere și prețul exact în calendarul live.</p>
+      <p><a href="{{ bookUrl }}">Vezi disponibilitatea și rezervă →</a></p>
+      <p>Vrei să întrebi întâi? Scrie-ne pe WhatsApp la <strong>0742 083 362</strong>.</p>
+    {% endif %}
+
+      {% if faq and faq.length %}
+      <section class="art-faq" id="intrebari">
+        <h2>{{ "Frequently asked questions" if isEn else "Întrebări frecvente" }}</h2>
+        {% for q in faq %}
+        <details>
+          <summary>{% if isEn %}{{ q.q_en }}{% else %}{{ q.q_ro }}{% endif %}</summary>
+          <p>{% if isEn %}{{ q.a_en }}{% else %}{{ q.a_ro }}{% endif %}</p>
+        </details>
+        {% endfor %}
+      </section>
+      {% endif %}
+    </div>
+  </div>
+</article>
+
+<section class="block" id="rezervare-cta" style="padding-top:0">
+  <div class="wrap">
+    <div class="band">
+      {% if isEn %}
+      <span class="pill">Direct booking · no commission</span>
+      <h2>Your stay in Sinaia</h2>
+      <p>A bright apartment with a mountain view, your own kitchen, and an indoor pool and spa steps away.</p>
+      <div class="cta-row">
+        <a href="{{ bookUrl }}" class="btn btn-ochre btn-lg">Check availability</a>
+        <a href="https://wa.me/40742083362" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Message on WhatsApp</a>
+      </div>
+      {% else %}
+      <span class="pill">Rezervare directă · fără comision</span>
+      <h2>Sejurul tău în Sinaia</h2>
+      <p>Un apartament luminos cu vedere la munte, bucătărie proprie, iar piscina și spa la câțiva pași.</p>
+      <div class="cta-row">
+        <a href="{{ bookUrl }}" class="btn btn-ochre btn-lg">Vezi disponibilitatea</a>
+        <a href="https://wa.me/40742083362" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Scrie pe WhatsApp</a>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": {{ title | dump | safe }},
+      "description": {{ description | dump | safe }},
+      "url": "{{ site.url }}{{ page.url }}",
+      "inLanguage": "{{ lang }}",
+      "primaryImageOfPage": "{{ site.url }}{{ ogImage }}",
+      "about": { "@type": "LodgingBusiness", "name": "Studio Dandelion", "url": "{{ site.url }}" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": {{ ("Home" if isEn else "Acasă") | dump | safe }}, "item": "{{ site.url }}{{ homeUrl }}" },
+        { "@type": "ListItem", "position": 2, "name": {{ ("Accommodation in Sinaia" if isEn else "Cazare în Sinaia") | dump | safe }}, "item": "{{ site.url }}{{ page.url }}" }
+      ]
+    }
+  ]
+}
+</script>
