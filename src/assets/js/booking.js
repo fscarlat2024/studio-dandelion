@@ -10,7 +10,7 @@
     ro: {
       checkin: "Sosire", checkout: "Plecare", pick: "Alege data", adults: "Adulți", children: "Copii", kidsSub: "sub 2 ani gratuit · peste 14 ani = adult", childAge: (n) => `Vârsta copilului ${n}`, ageOpt: (a) => (a === 0 ? "sub 2 ani" : `${a} ani`), agesHint: "Alege vârsta fiecărui copil.",
       pickDates: "Alege data sosirii și a plecării în calendar.", pickOut: "Alege acum data plecării.",
-      nights: (n) => (n === 1 ? "1 noapte" : `${n} nopți`), cleaning: "Curățenie", extrasTitle: "Opțional", perStay: "pe sejur", perNightShort: "pe noapte", perPersonNight: "de persoană / noapte", yourStay: "Sejurul tău", guestsL: "Oaspeți", guestsN: (n) => (n === 1 ? "1 persoană" : `${n} persoane`), total: "Total", club: (l, p) => `Reducere ${l} (${p}%)`,
+      nights: (n) => (n === 1 ? "1 noapte" : `${n} nopți`), cleaning: "Curățenie", mealCash: "cash la bistro, separat", extrasTitle: "Opțional", perStay: "pe sejur", perNightShort: "pe noapte", perPersonNight: "de persoană / noapte", yourStay: "Sejurul tău", guestsL: "Oaspeți", guestsN: (n) => (n === 1 ? "1 persoană" : `${n} persoane`), total: "Total", club: (l, p) => `Reducere ${l} (${p}%)`,
       joinHint: "Cu un cont Green Future Club, rezervarea îți aduce reduceri la sejururile viitoare.", join: "Creează cont",
       perNight: "lei / noapte", from: "de la", minStay: (n) => `Sejur minim: ${n} nopți`,
       next: "Continuă", bookNow: "Rezervă acum", request: "Trimite cererea de rezervare", back: "Înapoi",
@@ -42,7 +42,7 @@
     en: {
       checkin: "Check-in", checkout: "Check-out", pick: "Select date", adults: "Adults", children: "Children", kidsSub: "under 2 free · over 14 = adult", childAge: (n) => `Age of child ${n}`, ageOpt: (a) => (a === 0 ? "under 2" : `${a} years`), agesHint: "Please choose the age of each child.",
       pickDates: "Select your check-in and check-out dates in the calendar.", pickOut: "Now select your check-out date.",
-      nights: (n) => (n === 1 ? "1 night" : `${n} nights`), cleaning: "Cleaning", extrasTitle: "Optional", perStay: "per stay", perNightShort: "per night", perPersonNight: "per person / night", yourStay: "Your stay", guestsL: "Guests", guestsN: (n) => (n === 1 ? "1 guest" : `${n} guests`), total: "Total", club: (l, p) => `${l} discount (${p}%)`,
+      nights: (n) => (n === 1 ? "1 night" : `${n} nights`), cleaning: "Cleaning", mealCash: "cash at the bistro, separately", extrasTitle: "Optional", perStay: "per stay", perNightShort: "per night", perPersonNight: "per person / night", yourStay: "Your stay", guestsL: "Guests", guestsN: (n) => (n === 1 ? "1 guest" : `${n} guests`), total: "Total", club: (l, p) => `${l} discount (${p}%)`,
       joinHint: "With a Green Future Club account, this booking earns you discounts on future stays.", join: "Create account",
       perNight: "lei / night", from: "from", minStay: (n) => `Minimum stay: ${n} nights`,
       next: "Continue", bookNow: "Book now", request: "Send booking request", back: "Back",
@@ -238,8 +238,10 @@
       h("div", null, h("span", null, T.nights(q.nights)), h("span", null, `${q.subtotal} lei`)),
       q.discount ? h("div", { class: "bk-discount" }, h("span", null, q.offerTitle ? `${q.offerTitle} (${q.discountPct}%)` : T.club(q.level === "gold" ? "Gold" : "Silver", q.discountPct)), h("span", null, `-${q.discount} lei`)) : null,
       q.cleaningFee ? h("div", null, h("span", null, T.cleaning), h("span", null, `${q.cleaningFee} lei`)) : null,
-      ...(q.extras || []).map((x) => h("div", null, h("span", null, x.name), h("span", null, `${x.amount} lei`))),
-      h("div", { class: "bk-total" }, h("span", null, T.total), h("b", null, `${q.total} lei`)));
+      ...(q.extras || []).filter((x) => !x.bistro).map((x) => h("div", null, h("span", null, x.name), h("span", null, `${x.amount} lei`))),
+      h("div", { class: "bk-total" }, h("span", null, T.total), h("b", null, `${q.total} lei`)),
+      // masa de la bistro: separat, cash la bistro (nu intra in totalul cazarii)
+      ...(q.extras || []).filter((x) => x.bistro).map((x) => h("div", null, h("span", null, `${x.name} · ${T.mealCash}`), h("span", null, `${x.amount} lei`))));
   }
   function notes() {
     const p = state.property;
@@ -261,7 +263,7 @@
           state.extras = ev.target.checked ? [...keep, i] : state.extras.filter((k) => k !== i);
           if (state.checkout) loadQuote(); else renderSide();
         } } }),
-        h("span", null, `${x.name} · ${x.amount} lei ${x.per === "night" ? T.perNightShort : x.per === "person_night" ? T.perPersonNight : T.perStay}`))));
+        h("span", null, `${x.name} · ${x.amount} lei ${x.per === "night" ? T.perNightShort : x.per === "person_night" ? T.perPersonNight : T.perStay}${x.bistro ? ` · ${T.mealCash}` : ""}`))));
   }
   const narrow = (el) => { if (el) el.classList.add("bk-narrow"); return el; };
   function renderSummary() {
