@@ -112,6 +112,25 @@
     badge.textContent = T.status[b.status] || b.status;
     root.replaceChildren(badge, list);
     if (b.payment) root.append(payBox(b));
+    // plata cu cardul, cand rezervarea e confirmata, neplatita si apartamentul primeste card
+    if (b.canPayCard) {
+      const en = root.dataset.lang === "en";
+      const box = document.createElement("section"); box.className = "mg-pay mg-paycard";
+      const btn = document.createElement("button"); btn.type = "button"; btn.className = "btn btn-primary btn-lg";
+      btn.textContent = en ? `Pay ${b.total} lei by card` : `Plătește ${b.total} lei cu cardul`;
+      const msg = document.createElement("p"); msg.setAttribute("role", "status");
+      btn.addEventListener("click", async () => {
+        btn.disabled = true; msg.textContent = "";
+        try {
+          const r = await fetch(url("/pay"), { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lang: en ? "en" : "ro", returnBaseUrl: "https://dandelionsinaia.ro" }) });
+          const d = await r.json().catch(() => ({}));
+          if (!r.ok || !d.url) throw new Error();
+          location.href = d.url;
+        } catch { btn.disabled = false; msg.textContent = en ? "The payment could not start. Please try again." : "Plata nu a putut porni. Încearcă din nou."; }
+      });
+      box.append(btn, msg);
+      root.append(box);
+    }
     // check-in online: poza buletinului + regulamentul
     if (b.status === "pending" || b.status === "confirmed") {
       const en = root.dataset.lang === "en";
