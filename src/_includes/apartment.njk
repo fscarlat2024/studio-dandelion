@@ -5,7 +5,7 @@ layout: base.njk
 <main class="hero tall" id="top">
   <div class="hero-slides" data-slideshow aria-hidden="true">
     <div class="hero-slide is-active" style="--hs:url('{{ hero | replace('.jpg', '.webp') }}');--hsm:url('{{ hero | replace('.jpg', '-800.webp') }}')"></div>
-    {% for g in gallery %}<div class="hero-slide" style="--hs:url('{{ g.src | replace('.jpg', '.webp') }}');--hsm:url('{{ g.src | replace('.jpg', '-800.webp') }}')"></div>{% endfor %}
+    {% for g in gallery %}<div class="hero-slide" data-hs="url('{{ g.src | replace('.jpg', '.webp') }}')" data-hsm="url('{{ g.src | replace('.jpg', '-800.webp') }}')"></div>{% endfor %}
   </div>
   <div class="hero-veil" aria-hidden="true"></div>
   <div class="wrap hero-in">
@@ -74,7 +74,7 @@ layout: base.njk
     <div class="well-show">
       <div class="hero-slides" data-slideshow data-arrows>
         {% for w in site.wellness %}
-        <div class="hero-slide{% if loop.first %} is-active{% endif %}" style="background-image:url('{{ w.img }}')" role="img" aria-label="{{ w[lang].title }}">
+        <div class="hero-slide{% if loop.first %} is-active{% endif %}" {% if loop.first %}style="--hs:url('{{ w.img | replace('.jpg', '.webp') }}')"{% else %}data-hs="url('{{ w.img | replace('.jpg', '.webp') }}')"{% endif %} role="img" aria-label="{{ w[lang].title }}">
           <div class="well-cap"><b>{{ w[lang].title }}</b><span>{{ w[lang].note }}</span></div>
         </div>
         {% endfor %}

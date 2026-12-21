@@ -11,6 +11,13 @@
     var timer = null;
     var DELAY = box.hasAttribute("data-arrows") ? 4500 : 5000;
 
+    // lazy-load imagini: incarca doar slide-ul curent + urmatorul (restul la nevoie)
+    function reveal(s) {
+      if (!s) return;
+      if (s.dataset.hs) { s.style.setProperty("--hs", s.dataset.hs); delete s.dataset.hs; }
+      if (s.dataset.hsm) { s.style.setProperty("--hsm", s.dataset.hsm); delete s.dataset.hsm; }
+    }
+
     // buline
     var dots = document.createElement("div");
     dots.className = "hero-dots";
@@ -44,6 +51,8 @@
       slides[i].classList.remove("is-active");
       btns[i].classList.remove("on");
       i = (n + slides.length) % slides.length;
+      reveal(slides[i]);
+      reveal(slides[(i + 1) % slides.length]);
       slides[i].classList.add("is-active");
       btns[i].classList.add("on");
     }
@@ -55,6 +64,8 @@
     host.addEventListener("mouseenter", stop);
     host.addEventListener("mouseleave", start);
 
+    reveal(slides[0]);
+    reveal(slides[1]);
     start();
   });
 })();
