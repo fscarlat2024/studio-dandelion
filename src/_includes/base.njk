@@ -33,6 +33,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
+  {% if hero %}{% set heroBase = hero | replace('.jpg', '') %}
+  <link rel="preload" as="image" fetchpriority="high" href="{{ heroBase }}-800.webp" media="(max-width: 768px)">
+  <link rel="preload" as="image" fetchpriority="high" href="{{ heroBase }}.webp" media="(min-width: 769px)">
+  {% endif %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
